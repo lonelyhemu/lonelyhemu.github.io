@@ -43,6 +43,49 @@ button{background:none;border:0;color:var(--ink);cursor:pointer;display:grid;pla
 #theme:hover span{background:linear-gradient(90deg,transparent 50%,currentColor 50%)}
 :root[data-theme=dark] #theme span{background:currentColor}
 #menu{display:none;font-size:22px}
+ 
+.explore-wrap{
+  position:relative;
+}
+
+#exploreBtn{
+  font-size:20px;
+}
+
+.explore-icon{
+  line-height:1;
+}
+
+.explore-dropdown{
+  display:none;
+  position:absolute;
+  top:calc(100% + 12px);
+  right:0;
+  width:200px;
+  padding:7px 0;
+  background:var(--bg);
+  border:1px solid var(--line);
+  z-index:200;
+}
+
+.explore-dropdown.open{
+  display:block;
+}
+
+.explore-dropdown a{
+  display:block;
+  padding:10px 14px;
+  font-size:11px;
+  color:var(--text);
+  text-decoration:none;
+  transition:background .2s,color .2s;
+}
+
+.explore-dropdown a:hover{
+  background:var(--card);
+  color:var(--ink);
+}
+
 
 #home{position:relative;min-height:100vh;min-height:100svh;padding:calc(var(--head) + 40px) 0 130px;display:flex;align-items:center;overflow:hidden}
 .copy{position:relative;z-index:2;margin-left:7.8vw}
@@ -209,10 +252,34 @@ footer a:hover{color:var(--ink)}
   <a href="#people">people</a>
   <a href="#contact">contact</a>
 </nav>
-  <div class="tools">
-    <button id="theme" type="button" aria-label="Toggle theme"><span></span></button>
-    <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">&#8801;</button>
+  
+<div class="tools">
+  <button id="theme" type="button" aria-label="Toggle theme">
+    <span></span>
+  </button>
+
+  <div class="explore-wrap">
+    <button id="exploreBtn" type="button"
+      aria-label="Explore more"
+      aria-expanded="false"
+      aria-controls="exploreDropdown">
+      <span class="explore-icon">&#8942;</span>
+    </button>
+
+    <div id="exploreDropdown" class="explore-dropdown">
+      <a href="internship.html">Internships</a>
+      <a href="join.html">Join Reaperotics</a>
+      <a href="research.html">Research & Publications</a>
+      <a href="verify.html">Verify Certificate</a>
+    </div>
   </div>
+
+  <button id="menu" type="button"
+    aria-label="Menu"
+    aria-expanded="false"
+    aria-controls="nav">&#8801;</button>
+</div>
+
 </header>
 
 <main>
@@ -762,5 +829,31 @@ addEventListener('scroll',spy,{passive:true});
 addEventListener('resize',spy);
 spy();
 </script>
+ 
+const exploreBtn = document.getElementById('exploreBtn');
+const exploreDropdown = document.getElementById('exploreDropdown');
+
+exploreBtn.addEventListener('click', function(event) {
+  event.stopPropagation();
+
+  const isOpen = exploreDropdown.classList.toggle('open');
+  exploreBtn.setAttribute('aria-expanded', isOpen);
+});
+
+document.addEventListener('click', function(event) {
+  if (!event.target.closest('.explore-wrap')) {
+    exploreDropdown.classList.remove('open');
+    exploreBtn.setAttribute('aria-expanded', 'false');
+  }
+});
+
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
+    exploreDropdown.classList.remove('open');
+    exploreBtn.setAttribute('aria-expanded', 'false');
+  }
+});
+
 </body>
+ 
 </html>
