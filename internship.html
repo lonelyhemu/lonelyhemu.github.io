@@ -409,9 +409,11 @@ footer a:hover{color:var(--ink)}
   <p class="eyebrow">Contact</p>
   <h2>Join the next batch</h2>
   <p class="intro">Register your interest and we will reply with dates, fees and the next steps.</p>
-  <button type="button" id="openRegistration">
-    Register Now <span>→</span>
-</button>
+
+  <a class="cta" id="reg" href="#" onclick="return false;">
+    Register Now <b>&rarr;</b>
+  </a>
+
   <ul class="contact">
     <li><small>Address</small><p>Reaperotics<br>Vuda Colony, Kurmanapalem, Visakhapatnam</p></li>
     <li><small>Email</small><a href="mailto:reaperotics@gmail.com">reaperotics@gmail.com</a></li>
@@ -574,8 +576,7 @@ nv.onclick=function(e){if(e.target.tagName==='A')menu(false)};
 const registrationOverlay =
     document.getElementById("registrationOverlay");
 
-const openRegistration =
-    document.getElementById("openRegistration");
+const openRegistration = document.getElementById("reg");
 
 const closeRegistration =
     document.getElementById("closeRegistration");
@@ -590,7 +591,8 @@ const submitButton =
     registrationForm.querySelector(".registration-submit");
 
 // OPEN POPUP
-openRegistration.addEventListener("click", () => {
+openRegistration.addEventListener("click", (event) => {
+    event.preventDefault();
     registrationOverlay.classList.add("active");
     document.body.style.overflow = "hidden";
 });
