@@ -20,7 +20,7 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
     position: fixed;
     inset: 0;
     z-index: 9999;
-    display: flex;
+    display: none;
     justify-content: center;
     align-items: center;
     padding: 18px;
@@ -34,25 +34,23 @@ backdrop-filter: none;
 }
 
 .registration-overlay.active {
-    opacity: 1;
-    visibility: visible;
+    display: flex;
 }
 
 /* POPUP */
 .registration-modal {
     position: relative;
     width: 100%;
-    max-width: 440px;
-    max-height: 92vh;
+    max-width: 5800px;
+    max-height: 90vh;
     overflow-y: auto;
-    background: #f8f8f8;
+    background: #f1f1f1;
     color: #111;
-    padding: 24px 25px 20px;
-    border-radius: 5px;
-    box-shadow: 0 20px 70px rgba(0,0,0,0.3);
-
-    transform: translateY(12px);
-    transition: transform 0.25s ease;
+     padding: 38px 36px;
+    border-radius: 0;
+    box-shadow: none;
+    transform: none;
+    transition: none;
 }
 
 .registration-overlay.active .registration-modal {
