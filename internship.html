@@ -24,9 +24,9 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
     justify-content: center;
     align-items: center;
     padding: 18px;
-    background: rgba(0, 0, 0, 0.48);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
+    background: rgba(0, 0, 0, 0.55);
+backdrop-filter: none;
+-webkit-backdrop-filter: none;
 
     opacity: 0;
     visibility: hidden;
@@ -327,6 +327,8 @@ h2{font-size:clamp(24px,3vw,38px)}
 .list li{border-top:1px solid var(--line);padding:16px 0;color:var(--ink)}
 .list li:last-child{border-bottom:1px solid var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+
+ 
 .chips button{border:1px solid var(--line);background:var(--card);padding:12px 20px;font-size:13px;font-weight:500;transition:border-color .2s}
 .chips button:hover{border-color:var(--ink)}
 dialog{margin:auto;width:min(520px,calc(100vw - 32px));background:var(--bg);color:var(--text);border:1px solid var(--ink);padding:32px}
