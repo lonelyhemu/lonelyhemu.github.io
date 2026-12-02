@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VLSI Internship | REAPEROTICS</title>
-<meta name="description" content="A 96-day VLSI engineering internship by Reaperotics. Sixteen weeks from digital logic to RTL-to-GDSII, using only free and open-source tools.">
+<title>Internships | REAPEROTICS</title>
+<meta name="description" content="Reaperotics 96-day engineering internships: VLSI and Embedded Systems. Build real projects with free, open tools.">
 <link rel="canonical" href="https://reaperotics.me/internship.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>
@@ -15,7 +15,6 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-
  
 .internship-header{
   position:fixed;
@@ -78,264 +77,194 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,-apple-system,sans-serif;transition:background .3s,color .3s;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-header{position:fixed;inset:0 0 auto;height:var(--head);z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 4.5vw;background:var(--bg);border-bottom:1px solid var(--line);transition:background .3s}
-.brand{display:flex;align-items:center;color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+header{position:fixed;inset:0 0 auto;height:var(--head);z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 4.5vw;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;color:var(--ink);flex:none}
 .brand .m{width:48px;height:58px}
 .brand i{width:1px;height:34px;background:var(--line);margin:0 28px}
 .brand .w{width:150px;height:11px}
 nav{display:flex;gap:clamp(18px,2.4vw,40px);position:absolute;left:50%;transform:translateX(-50%)}
-nav a{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:8px 0;border-bottom:1.5px solid transparent;transition:border-color .2s,color .2s}
+nav a{font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:8px 0;border-bottom:1.5px solid transparent;transition:border-color .2s}
 nav a:hover{border-color:var(--faint)}
 nav a.on{color:var(--ink);font-weight:700;border-color:var(--ink)}
 .tools{display:flex;align-items:center;gap:14px;border-left:1px solid var(--line);padding-left:24px;height:34px}
-button{background:none;border:0;color:var(--ink);cursor:pointer;display:grid;place-items:center;width:34px;height:34px;font:inherit}
-#theme span{width:17px;height:17px;border:1.5px solid currentColor;border-radius:50%;transition:background .3s}
+button{background:none;border:0;color:var(--ink);cursor:pointer;font:inherit}
+.tools button{display:grid;place-items:center;width:34px;height:34px}
+#theme span{width:17px;height:17px;border:1.5px solid currentColor;border-radius:50%}
 #theme:hover span{background:linear-gradient(90deg,transparent 50%,currentColor 50%)}
 :root[data-theme=dark] #theme span{background:currentColor}
 #menu{display:none;font-size:22px}
-
 .eyebrow{display:flex;align-items:center;gap:16px;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
 .eyebrow::before{content:"";width:52px;height:1.5px;background:currentColor;flex:none}
-.more{display:inline-flex;align-items:center;gap:16px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
-.more b{font-size:20px;font-weight:400;transition:transform .2s}
-.more:hover b{transform:translateX(6px)}
-h1{color:var(--ink);font-size:clamp(34px,5.4vw,76px);line-height:1.08;letter-spacing:.04em;text-transform:uppercase;margin:28px 0 20px}
-h2{color:var(--ink);font-size:clamp(28px,3.6vw,48px);line-height:1.15;letter-spacing:.04em;text-transform:uppercase;margin:22px 0 14px}
-h3{color:var(--ink)}
-.tag{font-size:clamp(11px,1.1vw,18px);letter-spacing:.28em;text-transform:uppercase}
-.lead{max-width:460px;margin:30px 0 38px;font-size:15px}
+.wrap{width:100%;padding:0 7.8vw}
+.page{padding:90px 0;border-top:1px solid var(--line)}
+.top{padding-top:calc(var(--head) + 70px);border-top:0}
+h1,h2{color:var(--ink);font-size:clamp(30px,4vw,52px);line-height:1.15;letter-spacing:.04em;text-transform:uppercase;margin:22px 0 14px}
+h2{font-size:clamp(24px,3vw,38px)}
 .intro{max-width:620px}
-
-#top{position:relative;min-height:100vh;min-height:100svh;padding:calc(var(--head) + 40px) 0 80px;display:flex;align-items:center;overflow:hidden}
-.copy{position:relative;z-index:2;margin-left:7.8vw;max-width:50vw}
-.art{position:absolute;right:4vw;top:calc(50% + 30px);transform:translateY(-50%);width:min(38vw,560px);aspect-ratio:1;color:var(--ink);pointer-events:none}
-.art svg{width:100%;height:100%;overflow:visible;display:block}
-.tr{fill:none;stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
-.tm{fill:var(--ink)}
-.pins{stroke:var(--ink);stroke-width:4;stroke-dasharray:3 5;fill:none}
-
-.page{padding:100px 0 90px;border-top:1px solid var(--line)}
-.wrap{padding:0 7.8vw}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:44px}
-.g4{grid-template-columns:repeat(4,1fr)}
-.card{background:var(--card);border:1px solid var(--line);padding:26px;min-height:170px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
-.card:hover{border-color:var(--ink);transform:translateY(-4px)}
-.card span{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.06em}
-.card h3{margin-top:auto;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
-.card p{font-size:14px;color:var(--muted);margin-top:6px}
-.stat{font-size:clamp(34px,4vw,56px);font-weight:700;color:var(--ink)!important;line-height:1;margin-top:auto!important;letter-spacing:.02em}
-.tool{min-height:0;padding:22px}
-.tool h3{margin-top:0;margin-bottom:6px}
-.tool p{margin-top:0}
-
-.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
-.chip{width:auto;height:auto;padding:9px 18px;border:1px solid var(--line);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:inline-block}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip[disabled]{cursor:not-allowed;opacity:.65}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 26px}
-.filters .chip{cursor:pointer}.filters .chip:hover{border-color:var(--ink)}
-
-details{border:1px solid var(--line);background:var(--card);margin-bottom:12px}
-summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:90px 1fr auto 24px;gap:16px;align-items:center;padding:20px 24px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:20px;color:var(--ink);text-align:right}
-details[open] summary::after{content:"\2013"}
-details[open]{border-color:var(--ink)}
-.wk{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.ms{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:.02em}
-.lv{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 10px}
-.body{padding:0 24px 24px}
-.why{color:var(--muted);font-size:14px;margin-bottom:16px;max-width:640px}
-.day{display:grid;grid-template-columns:90px 240px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
-.day b{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.day strong{color:var(--ink);font-weight:600}
-.day.boss strong::after{content:" \2605";font-size:12px}
-.badge{margin-top:14px;padding:14px 18px;border:1px solid var(--ink);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
-
-.cta{margin-top:40px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.btn{padding:16px 28px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;display:inline-block}
-.btn:hover{opacity:.85}
+.tabs{display:flex;margin-top:40px;border:1px solid var(--line);width:max-content;max-width:100%}
+.tabs button{padding:14px 28px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.cta{display:inline-flex;align-items:center;gap:16px;margin-top:36px;padding:16px 28px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.cta b{font-weight:400;font-size:18px;transition:transform .2s}.cta:hover b{transform:translateX(6px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:44px}
+.grid.four{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:10px}
+.card span{font-size:12px;font-weight:700;color:var(--muted)}
+.card h3{color:var(--ink);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.card p{font-size:14px;color:var(--muted)}
+.card em{font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-top:auto;padding-top:10px}
+.list{list-style:none;margin-top:36px;max-width:760px}
+.list li{border-top:1px solid var(--line);padding:16px 0;color:var(--ink)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.chips button{border:1px solid var(--line);background:var(--card);padding:12px 20px;font-size:13px;font-weight:500;transition:border-color .2s}
+.chips button:hover{border-color:var(--ink)}
+dialog{margin:auto;width:min(520px,calc(100vw - 32px));background:var(--bg);color:var(--text);border:1px solid var(--ink);padding:32px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h3{color:var(--ink);font-size:18px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+dialog small{display:block;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:22px 0 6px}
+dialog code{display:block;background:var(--card);border:1px solid var(--line);padding:12px;font:13px/1.5 ui-monospace,Menlo,monospace;color:var(--ink);overflow-x:auto;white-space:pre-wrap}
+dialog a.go{text-decoration:underline;text-underline-offset:4px;color:var(--ink);overflow-wrap:anywhere}
+dialog .x{position:absolute;top:10px;right:14px;font-size:26px}
+.contact{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 40px;margin-top:44px}
+.contact li{border-top:1px solid var(--line);padding:22px 0 30px}
+.contact small{display:block;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.contact a,.contact p{color:var(--ink);font-size:17px;overflow-wrap:anywhere}
+.contact a:hover{text-decoration:underline;text-underline-offset:4px}
 footer{border-top:1px solid var(--line);padding:24px 7.8vw;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
 footer a:hover{color:var(--ink)}
-
-@media(max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)}.art{opacity:.12;width:70vw;right:-10vw}.copy{max-width:none;margin-right:7.8vw}}
-@media(max-width:1000px){
+@media(max-width:1240px){
  nav{display:none;position:fixed;top:var(--head);left:0;right:0;transform:none;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 6vw 18px;max-height:calc(100vh - var(--head));overflow:auto}
- nav.open{display:flex}
- nav a{padding:13px 0;align-self:flex-start}
- #menu{display:grid}
-}
-@media(max-width:760px){
- :root{--head:68px}
- header{padding:0 16px}
- .brand .m{width:38px;height:46px}.brand i{margin:0 14px}.brand .w{width:120px}
- .tools{gap:6px;padding-left:10px}
- .copy{margin:0 16px}.wrap{padding:0 16px}
- .eyebrow{gap:10px;letter-spacing:.14em;font-size:10px}.eyebrow::before{width:20px}
- .tag{letter-spacing:.2em;line-height:2}
- .g4{grid-template-columns:1fr}
- summary{grid-template-columns:1fr 24px;gap:6px 12px;padding:18px}
- summary .lv{grid-row:3;justify-self:start}
- summary::after{grid-column:2;grid-row:1}
- .body{padding:0 18px 20px}
- .day{grid-template-columns:1fr;gap:2px}
- footer{padding:24px 16px;flex-direction:column;gap:8px;text-align:center}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+ nav.open{display:flex}nav a{padding:13px 0;align-self:flex-start}#menu{display:grid}}
+@media(max-width:1100px){.grid.four{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){:root{--head:68px}header{padding:0 16px}.brand .m{width:38px;height:46px}.brand i{margin:0 14px}.brand .w{width:120px}.tools{gap:6px;padding-left:10px}.wrap{padding:0 16px}.grid.four{grid-template-columns:1fr}.page{padding:64px 0}footer{padding:24px 16px;flex-direction:column;gap:8px;text-align:center}.tabs button{padding:14px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<!-- Logo symbols copied from the main site -->
 <svg style="display:none"><symbol id="mark" viewBox="0 0 366.6 438.9"><path fill="currentColor" fill-rule="evenodd" d="M211.5 151.4L209.9 150.1L85.8 149.9L82.8 152.2L81.1 157.0L81.5 174.2L83.4 175.4L188.2 175.0L206.2 157.8ZM73.8 94.1L105.9 125.0L204.8 125.2L231.8 151.4L196.2 187.2L118.0 187.9L74.2 232.4L74.4 276.4L113.9 239.9L146.2 208.4L147.5 205.9L147.8 200.0L148.6 199.4L216.0 261.5L251.1 262.0L366.6 349.5L247.1 236.8L241.6 234.4L211.1 208.1L211.9 207.0L222.0 206.6L277.2 151.9L274.1 147.9L217.8 94.1ZM57.2 0.0L51.4 90.6L26.5 111.9L0.0 136.8L48.5 112.8L49.6 113.4L50.6 281.9L57.2 438.9L63.6 235.9L63.9 188.6L62.2 93.1Z"/></symbol><symbol id="word" viewBox="0 0 706.5 46.5"><path fill="currentColor" fill-rule="evenodd" d="M650.1 8.4L650.0 20.2L658.5 27.6L692.1 27.6L695.6 30.6L695.4 34.2L692.0 37.0L650.5 37.0L650.4 46.4L697.8 46.4L706.2 38.5L706.5 26.0L698.6 18.8L665.4 18.5L661.9 16.5L660.9 14.9L661.5 11.8L664.6 9.6L705.2 9.6L706.2 8.1L705.8 0.4L658.8 0.1ZM565.4 0.1L564.2 1.5L564.2 45.2L565.1 46.4L574.4 46.4L575.6 45.2L575.6 1.2L574.5 0.1ZM503.6 0.5L503.4 8.8L504.2 9.6L523.9 10.1L524.0 45.4L524.9 46.5L534.9 46.1L535.5 10.5L536.6 9.6L555.5 9.6L556.4 8.4L556.2 0.8ZM372.6 1.0L369.2 8.5L370.0 9.8L415.5 9.6L417.9 11.6L418.9 14.8L417.0 17.4L414.2 18.5L365.8 18.9L358.4 36.5L359.9 46.1L366.9 45.9L373.2 29.5L375.0 27.8L394.6 27.9L417.8 46.2L432.4 46.0L412.2 28.8L413.2 27.8L421.4 27.4L429.8 18.9L429.6 8.9L421.1 0.6L373.9 0.1ZM641.5 0.4L593.8 0.5L585.0 9.5L585.1 37.6L594.5 46.4L641.1 46.2L641.6 37.6L640.8 37.0L599.1 36.5L595.6 32.6L595.6 13.6L599.6 9.6L641.2 9.5ZM438.2 9.5L438.2 37.1L447.8 46.4L487.1 46.4L496.8 37.2L496.8 9.6L487.4 0.1L447.9 0.1ZM449.1 13.2L452.9 9.6L481.9 9.9L486.0 14.6L485.6 33.5L481.6 36.9L452.4 36.6L448.9 32.6ZM352.9 0.8L348.0 0.0L297.9 0.4L297.6 45.9L352.4 46.1L352.9 37.6L352.0 37.0L310.1 37.0L308.8 35.6L308.9 28.6L309.9 27.6L343.2 27.6L350.4 18.8L310.4 18.5L308.9 17.4L308.9 10.6L310.0 9.6L352.1 9.5L352.9 8.2ZM288.4 8.5L279.4 0.2L228.9 0.4L228.5 8.6L229.4 9.6L274.4 9.5L277.4 12.9L277.8 14.8L274.1 18.5L228.9 18.8L228.6 45.9L239.2 45.9L239.6 29.0L240.9 27.9L280.1 27.5L288.4 20.0ZM147.4 45.2L147.8 46.4L160.4 46.1L183.6 13.5L185.0 12.9L208.5 46.0L221.9 45.8L191.1 1.4L189.4 0.0L180.4 0.0L178.6 0.8ZM83.8 0.8L84.1 46.1L139.0 46.0L139.4 37.6L138.4 36.9L96.1 37.0L95.0 35.9L95.1 29.0L96.2 27.6L129.4 27.6L136.2 19.6L135.6 18.5L96.5 18.5L95.1 17.1L95.8 9.8L138.4 9.6L139.5 8.6L139.0 0.2ZM0.0 37.6L0.9 45.8L8.2 46.2L17.2 27.8L36.4 27.6L60.9 46.2L74.9 46.2L75.0 45.1L54.9 28.6L55.6 27.8L63.4 27.4L71.6 20.4L71.9 9.0L65.1 2.0L62.1 0.1L16.8 0.2L12.9 8.0L13.2 9.6L58.0 9.6L60.9 12.5L61.4 15.1L57.5 18.5L8.8 18.6Z"/></symbol></svg>
 
 
 <header class="internship-header">
-  <a class="brand" href="/" aria-label="Reaperotics home">
+  <a class="brand" href="index.html" aria-label="Reaperotics home">
     <svg class="m"><use href="#mark"/></svg>
     <i></i>
     <svg class="w"><use href="#word"/></svg>
   </a>
 
-  <a class="back-home" href="/">
+  <a class="back-home" href="index.html">
     <span>←</span> BACK TO HOME
   </a>
 </header>
 
 
 <main>
-<section id="top">
-  <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 400 400">
-      <!-- traces stop short of the chip so nothing touches the logo -->
-      <path class="tr" d="M0 200H62M338 200H400M200 0V62M200 338V400M0 120H50L80 150H92M400 285H350L322 257H308M120 400V352M290 0V50"/>
-      <rect class="tm" x="58" y="196" width="8" height="8"/><rect class="tm" x="334" y="196" width="8" height="8"/>
-      <rect class="tm" x="196" y="58" width="8" height="8"/><rect class="tm" x="196" y="334" width="8" height="8"/>
-      <rect x="110" y="110" width="180" height="180" fill="var(--ink)"/>
-      <path class="pins" d="M98 126V274M302 126V274M126 98H274M126 302H274"/>
-      <rect x="126" y="126" width="148" height="148" fill="none" stroke="var(--bg)" stroke-opacity=".45"/>
-      <svg x="150" y="141" width="100" height="118" viewBox="0 0 100 118" style="color:var(--bg)"><use href="#mark" width="100" height="118"/></svg>
-    </svg>
+<section id="top" class="page top"><div class="wrap">
+  <p class="eyebrow">Internship</p>
+  <h1>Learn by building</h1>
+  <p class="intro">Reaperotics internships are 96 days of hands-on engineering: real projects, free tools and mentor reviews, ending in a capstone you present on Demo Day. Choose your domain.</p>
+  <div class="tabs" role="tablist" aria-label="Internship domain">
+    <button role="tab" id="t-vlsi" aria-selected="true" data-k="vlsi">VLSI</button>
+    <button role="tab" id="t-emb" aria-selected="false" data-k="emb">Embedded</button>
   </div>
-  <div class="copy">
-    <p class="eyebrow">Internship &nbsp;/&nbsp; VLSI Engineering</p>
-    <h1>VLSI Internship</h1>
-    <p class="tag">Design. Simulate. Train like professionals.</p>
-    <p class="lead">A 96-day programme that takes you from digital logic to RTL-to-GDSII, with real projects, free tools and mentor reviews.</p>
-    <a class="more" href="#weeks">View the 16-week map <b>&rarr;</b></a>
-  </div>
-</section>
+</div></section>
 
-<section id="tracks" class="page">
-  <div class="wrap">
-    <p class="eyebrow">01 &nbsp;/&nbsp; tracks</p>
-    <h2>Choose a track</h2>
-    <p class="intro">VLSI is open now. More Reaperotics internship tracks will be added here.</p>
-    <div class="chips" aria-label="Internship tracks">
-      <span class="chip on" aria-current="true">VLSI</span>
-      <button class="chip" disabled>UAV and Drones &middot; soon</button>
-      <button class="chip" disabled>Robotics &middot; soon</button>
-      <button class="chip" disabled>Embedded Systems &middot; soon</button>
-      <button class="chip" disabled>CAD and Simulation &middot; soon</button>
-      <button class="chip" disabled>AI and Software &middot; soon</button>
-    </div>
-    <div class="grid g4">
-      <article class="card"><span>Duration</span><p class="stat">96</p><p>days of guided work</p></article>
-      <article class="card"><span>Structure</span><p class="stat">16</p><p>weekly missions</p></article>
-      <article class="card"><span>Levels</span><p class="stat">4</p><p>badges to earn</p></article>
-      <article class="card"><span>Cost of tools</span><p class="stat">0</p><p>every tool is free</p></article>
-    </div>
-  </div>
-</section>
+<section id="program" class="page"><div class="wrap">
+  <p class="eyebrow">Internship programme</p>
+  <h2 id="ptitle"></h2>
+  <p class="intro" id="pdesc"></p>
+  <div class="grid four" id="levels"></div>
+</div></section>
 
-<section id="levels" class="page">
-  <div class="wrap">
-    <p class="eyebrow">02 &nbsp;/&nbsp; journey</p>
-    <h2>Four levels</h2>
-    <p class="intro">Finish each level to earn its badge. Checkpoints with a live demo and viva come at days 48 and 78.</p>
-    <div class="grid g4" id="levelGrid"></div>
-  </div>
-</section>
+<section id="outcomes" class="page"><div class="wrap">
+  <p class="eyebrow">Internship outcomes</p>
+  <h2>What you leave with</h2>
+  <ul class="list" id="out"></ul>
+</div></section>
 
-<section id="toolkit" class="page">
-  <div class="wrap">
-    <p class="eyebrow">03 &nbsp;/&nbsp; toolkit</p>
-    <h2>Toolkit</h2>
-    <p class="intro">Every tool is free. If your laptop is low-end, start with the browser tools.</p>
-    <div class="grid" id="toolGrid"></div>
-  </div>
-</section>
+<section id="applications" class="page"><div class="wrap">
+  <p class="eyebrow">Applications</p>
+  <h2>Where these skills are used</h2>
+  <div class="grid" id="apps"></div>
+</div></section>
 
-<section id="weeks" class="page">
-  <div class="wrap">
-    <p class="eyebrow">04 &nbsp;/&nbsp; the 16-week map</p>
-    <h2>Week by week</h2>
-    <p class="intro">Open a week to see its daily builds. The last day of most weeks is a boss challenge, marked with a star.</p>
-    <div class="filters" id="filters" role="group" aria-label="Filter by level"></div>
-    <div id="weekList"></div>
-  </div>
-</section>
+<section id="toolkit" class="page"><div class="wrap">
+  <p class="eyebrow">Toolkit</p>
+  <h2>Every tool is free</h2>
+  <p class="intro">Use the browser tools first if your laptop is low-end. Select a tool to see how to install it. Setup is done together in Week 1.</p>
+  <div class="chips" id="tools"></div>
+</div></section>
 
-<section id="capstone" class="page">
-  <div class="wrap">
-    <p class="eyebrow">05 &nbsp;/&nbsp; capstone</p>
-    <h2>Capstone</h2>
-    <p class="intro">Choose one in week 15. Every capstone must include a spec document, RTL, a self-checking testbench, synthesis, a timing report and a hardened layout.</p>
-    <div class="grid" id="capGrid"></div>
-    <div class="cta">
-      <a class="btn" href="mailto:reaperotics@gmail.com?subject=VLSI%20Internship%20Application">Apply for the internship</a>
-      <a class="more" href="index.html#contact">Contact us <b>&rarr;</b></a>
-    </div>
-  </div>
-</section>
+<section id="contact" class="page"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h2>Join the next batch</h2>
+  <p class="intro">Register your interest and we will reply with dates, fees and the next steps.</p>
+  <a class="cta" id="reg" href="#">Register now <b>&rarr;</b></a>
+  <ul class="contact">
+    <li><small>Address</small><p>Reaperotics<br>Vuda Colony, Kurmanapalem, Visakhapatnam</p></li>
+    <li><small>Email</small><a href="mailto:reaperotics@gmail.com">reaperotics@gmail.com</a></li>
+    <li><small>Phone</small><a href="tel:+918985734542">+91 89857 34542</a></li>
+  </ul>
+</div></section>
 </main>
 
-<footer>
-  <span>&copy; 2026 Reaperotics. All rights reserved.</span>
-  <a href="#top">Back to top &uarr;</a>
-</footer>
+<dialog id="dlg"><button class="x" id="dx" aria-label="Close">&times;</button><div id="dbody"></div></dialog>
+
+<footer><span>&copy; 2026 Reaperotics. All rights reserved.</span><a href="#top">Back to top &uarr;</a></footer>
 
 <script>
-var LV=[["Cadet","Weeks 1\u20133","Logic, Verilog and clocked design"],["Designer","Weeks 4\u20138","FSMs, verification, datapaths, protocols"],["Engineer","Weeks 9\u201313","Synthesis, timing, CDC, CMOS, layout"],["Chip Maker","Weeks 14\u201316","RTL to GDSII and your capstone"]];
-var TOOLS=[["EDA Playground","Browser. Write and simulate Verilog with zero installation."],["Icarus Verilog + GTKWave","Local simulation and waveform viewing."],["Verilator","Fast simulation and linting."],["cocotb (Python)","Verification using Python."],["Yosys","Open-source synthesis."],["OpenSTA","Static timing analysis."],["ngspice + Xschem","Circuit-level simulation and schematics."],["Magic + Netgen + KLayout","Layout, DRC, LVS and GDS viewing."],["OpenLane / LibreLane + sky130","RTL-to-GDSII flow with the SkyWater open PDK."],["Git + GitHub, VS Code","Version control and your editor."]];
-var CAP=[["A","8-bit mini CPU","Fetch, decode and execute, plus a small Python assembler."],["B","UART-SPI bridge","With APB-controlled registers."],["C","AXI4-Stream image-line filter","For example, a 3-tap smoothing filter."],["D","Digital signal block","Such as a FIR filter with fixed-point coefficients."],["E","Your own idea","Approved by the mentor in week 14."]];
-/* [week, mission, level, why it matters, [[day title, what you build], ...], optional badge] */
-var W=[
-[1,"Lab Opens",1,"Every chip you have ever used started as text like you will write this week.",[["The Chip Journey","Run your first Verilog example on EDA Playground and see a waveform"],["Your Engineer\u2019s Desk","Install WSL/Ubuntu, create the vlsi-journal repo, make your first commit"],["Gates and Boolean Algebra","Half adder and full adder from gate primitives"],["Muxes, Decoders, Encoders","4:1 mux and 3:8 decoder"],["Debug Day","Fix a deliberately broken design and write a bug log"],["Boss Challenge","4-bit adder/subtractor from full adders"]]],
-[2,"Speak Hardware",1,"Verilog is not programming. It describes hardware that exists all at once.",[["Verilog Anatomy","Rewrite last week\u2019s circuits as proper modules"],["assign and always @(*)","2:1 mux three different ways"],["Vectors and Operators","Parity generator and bit-reverser"],["Parameters and Generate","N-bit adder with a parameter"],["Comparators and Priority Logic","8-bit comparator and priority encoder"],["Boss Challenge","8-operation ALU with zero and carry flags"]]],
-[3,"Give It a Heartbeat",1,"Clocks turn logic into machines that remember.",[["Latch vs Flip-Flop","D latch and D flip-flop"],["Clocked Always Blocks","8-bit register with enable"],["Counters and Shift Registers","8-bit up/down counter and a shift register"],["Resets","Same counter with synchronous and asynchronous reset"],["Clock Dividers and Debouncing","Clock divider and a debounce module"],["Boss Challenge","4-bit LFSR and a decimal stopwatch counter"]],"Level 1 complete: Cadet badge"],
-[4,"Teach It to Decide",2,"Almost every control block in every chip is a state machine.",[["Moore and Mealy","Draw 3 state diagrams on paper"],["Coding FSMs","Toggle FSM in the clean 3-block style"],["Sequence Detector","Detector for 1011"],["Traffic Light Controller","Two-road controller with timers"],["Vending Machine","Coin inputs and change"],["Boss Challenge","Digital door lock: 4-digit code, 3 attempts, lockout timer"]]],
-[5,"Trust but Verify",2,"In real chip companies, verification engineers outnumber designers.",[["Testbench Anatomy","Testbench for your ALU"],["Tasks and Functions","Reusable check tasks"],["Self-Checking Testbenches","Automatic PASS/FAIL for the counter and FSM"],["Files and Memory Init","Test vectors loaded from a file"],["cocotb with Python","Test the adder with random inputs"],["Boss Challenge","Verify the ALU with 1,000 random tests and find a planted bug"]]],
-[6,"Memory and Math",2,"Processors, filters and AI chips are mostly registers, memories and arithmetic.",[["Register File","8x8 with 2 read ports and 1 write port"],["RAM and ROM","Single-port RAM and a ROM from a file"],["Synchronous FIFO","8-deep FIFO"],["FIFO Flags","Full/empty flags and a stress test"],["Multipliers","8-bit sequential multiplier"],["Boss Challenge","Multiply-accumulate (MAC) unit with FIFO input, fully self-checked"]]],
-[7,"Make It Talk",2,"Chips must communicate. This is where your design meets the outside world.",[["UART Protocol","Draw the timing for the letter \u2018A\u2019 by hand"],["UART Transmitter","Baud generator plus TX FSM"],["UART Receiver","RX module with mid-bit sampling"],["Loopback","Send 256 bytes from TX to RX automatically"],["SPI Master","SPI master and a simple slave model"],["Mini-Project 1: Chat Chip","UART with TX and RX FIFOs and a self-checking testbench"]]],
-[8,"Handshakes",2,"Modern SoCs connect blocks with standard bus protocols, and AXI is everywhere.",[["Valid/Ready","Producer and consumer with backpressure"],["AXI4-Stream Basics","Stream source and sink"],["Register Slice","AXI-Stream register slice with a no-data-loss test"],["APB Register Block","APB slave with 4 registers"],["Integration","APB-controlled stream generator connected to a sink"],["Checkpoint 1","Live demo of Chat Chip and a viva on weeks 1\u20138"]],"Level 2 complete: Designer badge"],
-[9,"Logic to Gates",3,"Synthesis turns your Verilog into real gates. Bad RTL becomes bad hardware.",[["What Synthesis Does","Sketch what a full adder will become"],["First Synthesis with Yosys","Synthesise your counter and report the cell count"],["Reading a Netlist","Find and annotate your logic in the netlist"],["Synthesizable vs Not","Fix 3 designs that synthesise badly"],["Area Experiments","Same function written two ways, compared"],["Boss Challenge","Synthesise every design from weeks 1\u20138 and tabulate cell and flip-flop counts"]]],
-[10,"Race Against the Clock",3,"A chip that works but is too slow does not ship.",[["Setup and Hold","Hand-calculate slack for a 2-flop path"],["Clock Period and Slack","Compute maximum frequency for a given path"],["OpenSTA","Run STA on your synthesised multiplier with sky130"],["Pipelining","Pipeline a slow design"],["Fixing the Critical Path","Improve a failing path until slack is positive"],["Boss Challenge","Push your MAC unit to the highest clock frequency you can reach"]]],
-[11,"Crossing Borders",3,"Real chips have many clocks, and crossing between them is where bugs hide.",[["Metastability","Simulate a bad crossing in a testbench"],["The 2-Flop Synchronizer","Synchroniser module and test"],["Async FIFO and Gray Code","Gray code counter and async FIFO structure"],["Low Power Ideas","Add clock gating and estimate the activity change"],["Testability (DFT)","Convert a register into a scan-style register"],["Boss Challenge","Complete and verify an async FIFO with two clocks"]]],
-[12,"Down to Transistors",3,"Everything digital is built from analog behaviour. Understanding it makes you a better designer.",[["The MOSFET","Sketch NMOS and PMOS as switches"],["The CMOS Inverter","Inverter schematic in Xschem"],["ngspice Basics","DC sweep and transfer curve plot"],["Delay and Transients","Transient simulation and delay measurement"],["NAND, NOR and Sizing","Compare NAND and NOR delays"],["Boss Challenge","5-stage inverter chain, measure total delay and explain it"]]],
-[13,"Draw the Chip",3,"This is where your design becomes real shapes of metal and silicon.",[["Layout Basics in Magic","Draw rectangles on each layer"],["Inverter Layout","Complete CMOS inverter layout"],["DRC","Run DRC and fix every error"],["Extraction and LVS","LVS match with Netgen"],["Post-Layout Simulation","Compare extracted layout to the schematic"],["Checkpoint 2","Live demo of weeks 9\u201313 and a viva"]]],
-[14,"RTL to GDSII",4,"You will now run the same style of flow companies use, automatically.",[["The Flow Overview","Install OpenLane/LibreLane and check the version"],["First Run","Harden a simple counter end to end"],["Floorplan and Placement","Change utilisation and compare results"],["Clock Tree and Routing","Inspect the clock tree and routing in KLayout"],["Reading the Reports","One-page summary of your run"],["Boss Challenge","Harden your Chat Chip to a clean layout"]],"Level 3 complete: Engineer badge"],
-[15,"Capstone Build",4,"Choose one capstone and take it from specification to a verified design.",[["Specification","Inputs, outputs, features and block diagram"],["Architecture and Interfaces","Modules and their signals"],["Implement Core Blocks","Main datapath and logic"],["Implement Control","FSM and control"],["Integration","Top-level simulation"],["Verification","Self-checking testbench with random and corner tests"]]],
-[16,"Capstone Finish and Demo Day",4,"Finish, polish and present your chip.",[["Synthesis and Timing","Synthesise, run STA and fix violations"],["Physical Design","Full RTL-to-GDSII flow"],["Polish","Clean code and a README with diagrams and results"],["Portfolio","One-page project poster, LinkedIn and resume update"],["Mock Viva","Practise interview questions and defend your design"],["Demo Day","Present live, then receive feedback, final grade and certificate"]],"Level 4 complete: Chip Maker badge"]];
-function el(id){return document.getElementById(id)}
-el("levelGrid").innerHTML=LV.map(function(l,i){return '<article class="card"><span>Level '+(i+1)+' \u00b7 '+l[1]+'</span><h3>'+l[0]+'</h3><p>'+l[2]+'</p></article>'}).join("");
-el("toolGrid").innerHTML=TOOLS.map(function(t){return '<article class="card tool"><h3>'+t[0]+'</h3><p>'+t[1]+'</p></article>'}).join("");
-el("capGrid").innerHTML=CAP.map(function(c){return '<article class="card"><span>Option '+c[0]+'</span><h3>'+c[1]+'</h3><p>'+c[2]+'</p></article>'}).join("");
-var day=0,html=[];
-W.forEach(function(w){
-  var rows=w[4].map(function(d){day++;var boss=/^Boss/.test(d[0]);return '<div class="day'+(boss?' boss':'')+'"><b>Day '+day+'</b><strong>'+d[0]+'</strong><span>'+d[1]+'</span></div>'}).join("");
-  html.push('<details data-l="'+w[2]+'"><summary><span class="wk">Week '+w[0]+'</span><span class="ms">'+w[1]+'</span><span class="lv">Level '+w[2]+'</span></summary><div class="body"><p class="why">Why it matters: '+w[3]+'</p>'+rows+(w[5]?'<p class="badge">'+w[5]+'</p>':'')+'</div></details>');
-});
-el("weekList").innerHTML=html.join("");
-var fl=[["All",0]].concat(LV.map(function(l,i){return [l[0],i+1]}));
-el("filters").innerHTML=fl.map(function(f,i){return '<button type="button" class="chip'+(i?'':' on')+'" data-f="'+f[1]+'">'+f[0]+'</button>'}).join("");
-el("filters").onclick=function(e){var b=e.target.closest("button");if(!b)return;var f=b.dataset.f;
-  [].forEach.call(el("filters").children,function(c){c.classList.toggle("on",c===b)});
-  [].forEach.call(el("weekList").children,function(d){d.style.display=(f==="0"||d.dataset.l===f)?"":"none"})};
-/* theme + menu, same behaviour as the main site */
-var root=document.documentElement,tb=el("theme"),mb=el("menu"),nv=el("nav");
-function label(){var s='Switch to '+(root.dataset.theme==='dark'?'light':'dark')+' theme';tb.title=s;tb.setAttribute('aria-label',s)}
-label();
+var D={
+vlsi:{name:"VLSI Internship",desc:"Go from digital logic to a chip layout. You write Verilog, verify it, synthesise it and take a design all the way from RTL to GDSII using the open-source SkyWater sky130 process.",
+levels:[["Cadet","Weeks 1–3","Digital logic, Verilog and clocked design."],["Designer","Weeks 4–8","State machines, verification, datapaths, UART, SPI and AXI."],["Engineer","Weeks 9–13","Synthesis, timing, clock crossings, CMOS circuits and layout."],["Chip Maker","Weeks 14–16","Automated RTL-to-GDSII, your capstone and Demo Day."]],
+out:["Design, simulate and verify digital blocks in Verilog","Write self-checking testbenches, including Python (cocotb) tests","Synthesise a design and read timing reports","Run a complete RTL-to-GDSII flow on an open process","A capstone project on GitHub with a layout you can show","Completion certificate and a portfolio poster"],
+apps:[["Chip design","Front-end RTL design for SoCs and custom silicon."],["Verification","Testbench and coverage work, the largest team in most chip companies."],["FPGA engineering","Prototyping and acceleration with the same RTL skills."],["Physical design","Timing closure, floorplanning and layout."]],
+tools:[["EDA Playground","Browser Verilog simulation","https://edaplayground.com","Nothing to install. Create a free account and run Verilog in your browser.","Best first stop on a low-end laptop."],
+["Icarus Verilog + GTKWave","Local simulation and waveforms","https://steveicarus.github.io/iverilog/","Ubuntu or WSL:\nsudo apt install iverilog gtkwave","Run iverilog to compile and vvp to simulate, then open the .vcd file in GTKWave."],
+["Verilator","Fast simulation and linting","https://www.veripool.org/verilator/","Ubuntu or WSL:\nsudo apt install verilator","Run verilator --lint-only on your files to catch mistakes early."],
+["cocotb","Verification with Python","https://www.cocotb.org","pip install cocotb","Needs Python 3 and a simulator such as Icarus."],
+["Yosys","Open-source synthesis","https://yosyshq.net/yosys/","Ubuntu or WSL:\nsudo apt install yosys","Use it to turn your Verilog into a gate-level netlist and read the cell count."],
+["OpenSTA","Static timing analysis","https://github.com/The-OpenROAD-Project/OpenSTA","Follow the build steps in the repository README.","Needs a netlist, a timing library and clock constraints."],
+["ngspice + Xschem","Circuit simulation and schematics","https://ngspice.sourceforge.io","Ubuntu or WSL:\nsudo apt install ngspice xschem","Xschem draws the schematic and ngspice simulates it."],
+["Magic + Netgen + KLayout","Layout, DRC, LVS and GDS viewing","https://github.com/RTimothyEdwards/magic","Ubuntu or WSL:\nsudo apt install magic netgen klayout","Magic for drawing and DRC, Netgen for LVS, KLayout for viewing GDS."],
+["OpenLane / LibreLane + sky130","RTL-to-GDSII flow","https://github.com/The-OpenROAD-Project/OpenLane","Follow the official install guide. It usually needs Docker or Nix.","We provide a prepared environment if installation is hard on your machine."],
+["Git + GitHub + VS Code","Version control and editor","https://git-scm.com","Ubuntu or WSL:\nsudo apt install git\nInstall VS Code from code.visualstudio.com","You will keep a daily journal repo from Day 2."]]},
+emb:{name:"Embedded Internship",desc:"Learn firmware the way professionals do it. You work with microcontrollers, sensors, timers, buses, an RTOS and WiFi, and build one device, Sentinel, that grows through the programme.",
+levels:[["Spark","Weeks 1–3","Electricity, C for firmware, GPIO, timers, interrupts and PWM."],["Builder","Weeks 4–8","Sensors, serial communication, I2C, SPI, firmware design and testing."],["Engineer","Weeks 9–13","ARM Cortex-M, DMA, RTOS, WiFi and MQTT, power and reliability."],["Product Maker","Weeks 14–16","Professional workflow, capstone build and Demo Day."]],
+out:["Write firmware from direct register control up to RTOS tasks","Read sensors, filter noisy data and talk over UART, I2C and SPI","Connect a device to the cloud with WiFi and MQTT","Test firmware with host unit tests, static analysis and CI","A capstone with a KiCad schematic, firmware repo and demo video","Completion certificate and a portfolio poster"],
+apps:[["Consumer devices","Appliances, wearables and smart home products."],["IoT and agriculture","Connected sensors, loggers and controllers."],["Robotics and drones","Flight and motor control firmware."],["Industrial and medical","Reliable devices that run for years unattended."]],
+tools:[["Wokwi","Browser simulator for Arduino, ESP32 and Pico","https://wokwi.com","Nothing to install. Open the site and start a new project.","Use its logic analyzer export to check your timing."],
+["VS Code + PlatformIO","Editor and build system","https://platformio.org","Install VS Code, then add the PlatformIO IDE extension from the Extensions tab.","Create each project from a PlatformIO board template."],
+["Compilers (avr-gcc, Arm GNU, Pico SDK)","The compilers behind the boards","https://github.com/raspberrypi/pico-sdk","Ubuntu or WSL:\nsudo apt install gcc-avr gcc-arm-none-eabi","PlatformIO installs most of these for you."],
+["Renode and QEMU","Emulators for Arm boards","https://renode.io","Ubuntu or WSL:\nsudo apt install qemu-system-arm\nDownload Renode from its website.","Used for bare-metal work in Weeks 9 and 10."],
+["GDB","Debugging","https://www.sourceware.org/gdb/","Ubuntu or WSL:\nsudo apt install gdb-multiarch","You will step through startup code with it."],
+["GTKWave / PulseView","Logic-analyzer captures","https://sigrok.org/wiki/PulseView","Ubuntu or WSL:\nsudo apt install pulseview gtkwave","Open the captures exported from Wokwi."],
+["KiCad","Schematics and bill of materials","https://www.kicad.org","Ubuntu or WSL:\nsudo apt install kicad","Used in Week 14 for the Sentinel schematic."],
+["Python","Test scripts and serial tools","https://www.python.org","Ubuntu or WSL:\nsudo apt install python3 python3-pip","Install pyserial for serial tools."],
+["Git + GitHub + Actions","Version control and automatic tests","https://docs.github.com/actions","Ubuntu or WSL:\nsudo apt install git","Actions builds and tests your firmware on every push."],
+["cppcheck, clang-tidy, Unity","Quality tools and C unit tests","https://github.com/ThrowTheSwitch/Unity","Ubuntu or WSL:\nsudo apt install cppcheck clang-tidy\nGet Unity from its GitHub page.","Unity tests your logic on the laptop, without a board."],
+["Node-RED + MQTT test broker","Cloud side of Sentinel","https://nodered.org","Needs Node.js. Then:\nnpm install -g node-red\nBroker: test.mosquitto.org","Never send private data to a public test broker."]]}
+};
+var cur='vlsi',$=function(i){return document.getElementById(i)};
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function show(k){cur=k;var d=D[k];
+ document.querySelectorAll('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.k===k)});
+ $('ptitle').textContent=d.name;$('pdesc').textContent=d.desc;
+ $('levels').innerHTML=d.levels.map(function(l,i){return '<article class="card"><span>Level 0'+(i+1)+'</span><h3>'+l[0]+'</h3><p>'+l[2]+'</p><em>'+l[1]+'</em></article>'}).join('');
+ $('out').innerHTML=d.out.map(function(o){return '<li>'+o+'</li>'}).join('');
+ $('apps').innerHTML=d.apps.map(function(a){return '<article class="card"><h3>'+a[0]+'</h3><p>'+a[1]+'</p></article>'}).join('');
+ $('tools').innerHTML=d.tools.map(function(t,i){return '<button type="button" data-i="'+i+'">'+t[0]+'</button>'}).join('');
+ $('reg').href='mailto:reaperotics@gmail.com?subject='+encodeURIComponent(d.name+' registration')+'&body='+encodeURIComponent('Name:\nCollege:\nPhone:\nDomain: '+d.name+'\n');
+ try{history.replaceState(null,'','#'+k)}catch(e){}}
+document.querySelector('.tabs').onclick=function(e){if(e.target.dataset.k)show(e.target.dataset.k)};
+$('tools').onclick=function(e){var b=e.target.closest('button');if(!b)return;var t=D[cur].tools[b.dataset.i];
+ $('dbody').innerHTML='<h3>'+esc(t[0])+'</h3><p>'+esc(t[1])+'</p><small>How to install</small><code>'+esc(t[3])+'</code><small>Tip</small><p>'+esc(t[4])+'</p><small>Official link</small><a class="go" href="'+t[2]+'" target="_blank" rel="noopener">'+t[2]+'</a>';
+ $('dlg').showModal()};
+$('dx').onclick=function(){$('dlg').close()};
+$('dlg').onclick=function(e){if(e.target===this)this.close()};
+var h=location.hash.slice(1);show(h==='emb'?'emb':'vlsi');
+var root=document.documentElement,tb=$('theme'),mb=$('menu'),nv=$('nav');
+function label(){var s='Switch to '+(root.dataset.theme==='dark'?'light':'dark')+' theme';tb.title=s;tb.setAttribute('aria-label',s)}label();
 tb.onclick=function(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}label()};
 function menu(o){nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
 mb.onclick=function(){menu(!nv.classList.contains('open'))};
