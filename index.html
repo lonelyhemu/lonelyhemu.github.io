@@ -889,7 +889,7 @@ header{background:var(--bg)}
     <a href="#domains">domains</a>
     <a href="#projects">projects</a>
     <a href="#lab">lab</a>
-    <a href="#internships">internships</a>
+    <a href="internship.html">internships</a>
     <a href="#faq">faq</a>
     <a href="#contact">contact</a>
   </nav>
@@ -921,7 +921,7 @@ header{background:var(--bg)}
     <p class="lead">A multidisciplinary engineering collective, building intelligent systems for a smarter tomorrow.</p>
     <div class="hero-actions">
       <a class="more" href="#domains">Explore domains <b>&rarr;</b></a>
-      <a class="hero-cta-solid" href="#internships">Internships <b>&rarr;</b></a>
+      <a class="hero-cta-solid" href="internship.html">Internships <b>&rarr;</b></a>
     </div>
   </div>
   <div class="dots">
@@ -929,7 +929,7 @@ header{background:var(--bg)}
     <a href="#about" aria-label="About">02</a>
     <a href="#domains" aria-label="Domains">03</a>
     <a href="#projects" aria-label="Projects">04</a>
-    <a href="#internships" aria-label="Internships">05</a>
+    <a href="internship.html" aria-label="Internships">05</a>
     <a href="#faq" aria-label="FAQ">07</a>
     <a href="#contact" aria-label="Contact">08</a>
   </div>
@@ -1097,7 +1097,7 @@ header{background:var(--bg)}
         <div><b>Integrity first</b><p>Honest work, honest documents, honest communication.</p></div>
       </div></div>
     <div class="internship-panel"><div class="internship-copy"><span class="internship-kicker">Join us</span><h3>Let’s build together</h3><p>Pick a domain, join an internship or get in touch. We would like to hear from you.</p></div>
-      <div class="internship-actions"><a class="btn-solid" href="#internships">Internships <b>&rarr;</b></a><a class="btn-outline" href="#contact">Contact us <b>&rarr;</b></a></div></div>
+      <div class="internship-actions"><a class="btn-solid" href="internship.html">Internships <b>&rarr;</b></a><a class="btn-outline" href="#contact">Contact us <b>&rarr;</b></a></div></div>
   </div>
 </section>
 
@@ -1599,7 +1599,7 @@ header{background:var(--bg)}
   </div>
 </section>
 
-<section id="internPage" class="page" hidden><div class="wrap"><a class="dp-back" href="#internships"><b>&larr;</b> All internships</a><div id="ipBody"></div></div></section>
+<section id="internPage" class="page" hidden><div class="wrap"><a class="dp-back" href="internship.html"><b>&larr;</b> All internships</a><div id="ipBody"></div></div></section>
 <section id="personPage" class="page" hidden><div class="wrap"><a class="dp-back" href="#about"><b>&larr;</b> About &amp; team</a><div id="ppBody"></div></div></section>
 </main>
 
@@ -1708,7 +1708,7 @@ header{background:var(--bg)}
         </div>
         <div class="modal-actions">
           <button type="button" class="btn-solid" id="dmJoinBtn">Join Internship <b>&rarr;</b></button>
-          <a class="btn-outline" id="dmProgrammeLink" href="#internships">View Internship Programme <b>&rarr;</b></a>
+          <a class="btn-outline" id="dmProgrammeLink" href="internship.html">View Internship Programme <b>&rarr;</b></a>
         </div>
       </div>
     </div>
@@ -2546,7 +2546,7 @@ function showLabelsStatic(svg){[].forEach.call(svg.querySelectorAll('.lbl'),func
       '<div class="dp-sec"><small>Toolchain</small><div class="dp-chips">'+chipsFor(key)+'</div></div>'+
       flowFor(key,'How the programme flows')+
       '<div class="internship-panel dp-intern"><div class="internship-copy"><span class="internship-kicker">Next batch</span><h3>Ready to start?</h3><p>Register for '+internName(key)+' and tell us a little about your interests and experience. The team will guide you from there.</p></div>'+
-      '<div class="internship-actions"><button class="btn-solid" type="button" data-join="'+d.formValue+'">Register now <b>&rarr;</b></button><a class="btn-outline" href="#internships">All internships <b>&rarr;</b></a></div></div>'+
+      '<div class="internship-actions"><button class="btn-solid" type="button" data-join="'+d.formValue+'">Register now <b>&rarr;</b></button><a class="btn-outline" href="internship.html">All internships <b>&rarr;</b></a></div></div>'+
       '<div class="dp-nav" aria-label="Other internships"><a href="#internship-'+pK+'"><span>&larr; Previous</span><strong>'+internName(pK)+'</strong></a><a href="#internship-'+nK+'"><span>Next &rarr;</span><strong>'+internName(nK)+'</strong></a></div>';
     artFor(key,document.getElementById('ipArt'),'ip','static');
   }
