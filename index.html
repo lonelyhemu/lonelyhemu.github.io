@@ -24,7 +24,7 @@ document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: da
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f0f0f0;--bg-glass:rgba(240,240,240,.88);--ink:#0a0a0a;--text:#262626;--muted:#777;--faint:#b5b5b5;--line:#c4c4c4;--card:#f6f6f6;--head:80px;color-scheme:light}
 :root[data-theme=dark]{--bg:#0c0c0d;--bg-glass:rgba(12,12,13,.88);--ink:#f2f2f2;--text:#d0d0d0;--muted:#8d8d90;--faint:#55555a;--line:#303034;--card:#131315;color-scheme:dark}
@@ -892,6 +892,55 @@ header{background:var(--bg)}
 #faq .faq-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:34px}
 </style>
 
+<style id="contact-social">
+/* ===== Social icons (team) ===== */
+.soc-row{display:flex;gap:8px;margin-top:14px}
+.soc{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.soc:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.soc svg{width:16px;height:16px;display:block}
+.person-card:not(:first-child) .person-info{flex:1}
+.person-card:not(:first-child) .soc-row{margin-top:auto;padding-top:16px}
+.person-card:first-child .soc-row{margin-top:20px}
+.pp-head .soc-row{margin:0 0 22px}
+
+/* ===== Contact page ===== */
+#contact .ct-top{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+#contact h2.ct-title{font-family:"Orbitron","Inter",sans-serif;font-weight:800;font-size:clamp(30px,4.6vw,60px);letter-spacing:.03em;line-height:1.1;margin:22px 0 26px}
+.ct-lead{font-size:clamp(16px,1.5vw,19px);line-height:1.6;color:var(--text);max-width:540px}
+.ct-info{display:grid;grid-template-columns:1fr auto;gap:clamp(20px,3vw,44px);margin-top:44px;align-items:stretch}
+.ct-list{list-style:none;display:grid;gap:26px;padding-right:clamp(16px,3vw,40px);border-right:1px solid var(--line)}
+.ct-list li{display:flex;gap:22px;align-items:center;font-size:14px;line-height:1.5;color:var(--text)}
+.ct-list svg{width:24px;height:24px;flex:none;color:var(--ink)}
+.ct-list a{color:var(--text)}
+.ct-tag{align-self:center;font-size:clamp(15px,1.5vw,19px);letter-spacing:.3em;text-transform:uppercase;line-height:1.7;color:var(--text);max-width:170px}
+.ct-tag:after{content:"";display:block;width:52px;height:2px;background:var(--ink);margin-top:16px}
+.ct-form{border:1px solid var(--line);background:var(--card);padding:clamp(22px,2.6vw,34px);display:grid;gap:18px}
+.ct-form label{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:8px}
+.ct-form input,.ct-form select,.ct-form textarea{width:100%;font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:13px 14px;border-radius:0;appearance:none;-webkit-appearance:none}
+.ct-form select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23777' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.ct-form textarea{min-height:104px;resize:vertical}
+.ct-form input:focus,.ct-form select:focus,.ct-form textarea:focus{outline:none;border-color:var(--ink)}
+.ct-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ct-send{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:17px 20px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);font:inherit;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.ct-send:disabled{opacity:.6;cursor:default}
+.ct-status{font-size:13px;min-height:18px;margin:-6px 0 0}
+.ct-bottom{display:grid;grid-template-columns:1.5fr 1fr 1fr;margin-top:clamp(40px,5vw,64px);align-items:stretch}
+.ct-map{min-height:230px;border:1px solid var(--line);background:var(--card);overflow:hidden}
+.ct-map iframe{display:block;width:100%;height:100%;min-height:230px;border:0;filter:grayscale(1)}
+.ct-col{padding:0 clamp(20px,3.4vw,48px);border-left:1px solid var(--line)}
+.ct-col:first-of-type{margin-left:clamp(20px,3.4vw,48px)}
+.ct-col h4{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:6px 0 20px}
+.ct-links{list-style:none;display:grid;gap:4px}
+.ct-links a{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:14px;color:var(--text)}
+.ct-social{display:flex;gap:12px;flex-wrap:wrap}
+.ct-social .soc{width:40px;height:40px;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ct-social .soc svg{width:20px;height:20px}
+.ct-social .soc:hover{background:var(--bg);color:var(--ink)}
+.ct-rule{display:block;width:34px;height:2px;background:var(--ink);margin:22px 0 16px}
+.ct-col p{font-size:14px;color:var(--text)}
+@media(max-width:1000px){#contact .ct-top{grid-template-columns:1fr}.ct-bottom{grid-template-columns:1fr 1fr}.ct-map{grid-column:1/-1}.ct-col:first-of-type{margin-left:0;border-left:0;padding-left:0;margin-top:28px}}
+@media(max-width:600px){.ct-info{grid-template-columns:1fr}.ct-list{border-right:0;padding-right:0;border-bottom:1px solid var(--line);padding-bottom:24px}.ct-row{grid-template-columns:1fr}.ct-bottom{grid-template-columns:1fr}.ct-col,.ct-col:first-of-type{border-left:0;padding:0;margin:28px 0 0}.ct-tag{max-width:none}}
+</style>
 <svg style="display:none"><symbol id="mark" viewBox="0 0 366.6 438.9"><path fill="currentColor" fill-rule="evenodd" d="M211.5 151.4L209.9 150.1L85.8 149.9L82.8 152.2L81.1 157.0L81.5 174.2L83.4 175.4L188.2 175.0L206.2 157.8ZM73.8 94.1L105.9 125.0L204.8 125.2L231.8 151.4L196.2 187.2L118.0 187.9L74.2 232.4L74.4 276.4L113.9 239.9L146.2 208.4L147.5 205.9L147.8 200.0L148.6 199.4L216.0 261.5L251.1 262.0L366.6 349.5L247.1 236.8L241.6 234.4L211.1 208.1L211.9 207.0L222.0 206.6L277.2 151.9L274.1 147.9L217.8 94.1ZM57.2 0.0L51.4 90.6L26.5 111.9L0.0 136.8L48.5 112.8L49.6 113.4L50.6 281.9L57.2 438.9L63.6 235.9L63.9 188.6L62.2 93.1Z"/></symbol><symbol id="word" viewBox="0 0 706.5 46.5"><path fill="currentColor" fill-rule="evenodd" d="M650.1 8.4L650.0 20.2L658.5 27.6L692.1 27.6L695.6 30.6L695.4 34.2L692.0 37.0L650.5 37.0L650.4 46.4L697.8 46.4L706.2 38.5L706.5 26.0L698.6 18.8L665.4 18.5L661.9 16.5L660.9 14.9L661.5 11.8L664.6 9.6L705.2 9.6L706.2 8.1L705.8 0.4L658.8 0.1ZM565.4 0.1L564.2 1.5L564.2 45.2L565.1 46.4L574.4 46.4L575.6 45.2L575.6 1.2L574.5 0.1ZM503.6 0.5L503.4 8.8L504.2 9.6L523.9 10.1L524.0 45.4L524.9 46.5L534.9 46.1L535.5 10.5L536.6 9.6L555.5 9.6L556.4 8.4L556.2 0.8ZM372.6 1.0L369.2 8.5L370.0 9.8L415.5 9.6L417.9 11.6L418.9 14.8L417.0 17.4L414.2 18.5L365.8 18.9L358.4 36.5L359.9 46.1L366.9 45.9L373.2 29.5L375.0 27.8L394.6 27.9L417.8 46.2L432.4 46.0L412.2 28.8L413.2 27.8L421.4 27.4L429.8 18.9L429.6 8.9L421.1 0.6L373.9 0.1ZM641.5 0.4L593.8 0.5L585.0 9.5L585.1 37.6L594.5 46.4L641.1 46.2L641.6 37.6L640.8 37.0L599.1 36.5L595.6 32.6L595.6 13.6L599.6 9.6L641.2 9.5ZM438.2 9.5L438.2 37.1L447.8 46.4L487.1 46.4L496.8 37.2L496.8 9.6L487.4 0.1L447.9 0.1ZM449.1 13.2L452.9 9.6L481.9 9.9L486.0 14.6L485.6 33.5L481.6 36.9L452.4 36.6L448.9 32.6ZM352.9 0.8L348.0 0.0L297.9 0.4L297.6 45.9L352.4 46.1L352.9 37.6L352.0 37.0L310.1 37.0L308.8 35.6L308.9 28.6L309.9 27.6L343.2 27.6L350.4 18.8L310.4 18.5L308.9 17.4L308.9 10.6L310.0 9.6L352.1 9.5L352.9 8.2ZM288.4 8.5L279.4 0.2L228.9 0.4L228.5 8.6L229.4 9.6L274.4 9.5L277.4 12.9L277.8 14.8L274.1 18.5L228.9 18.8L228.6 45.9L239.2 45.9L239.6 29.0L240.9 27.9L280.1 27.5L288.4 20.0ZM147.4 45.2L147.8 46.4L160.4 46.1L183.6 13.5L185.0 12.9L208.5 46.0L221.9 45.8L191.1 1.4L189.4 0.0L180.4 0.0L178.6 0.8ZM83.8 0.8L84.1 46.1L139.0 46.0L139.4 37.6L138.4 36.9L96.1 37.0L95.0 35.9L95.1 29.0L96.2 27.6L129.4 27.6L136.2 19.6L135.6 18.5L96.5 18.5L95.1 17.1L95.8 9.8L138.4 9.6L139.5 8.6L139.0 0.2ZM0.0 37.6L0.9 45.8L8.2 46.2L17.2 27.8L36.4 27.6L60.9 46.2L74.9 46.2L75.0 45.1L54.9 28.6L55.6 27.8L63.4 27.4L71.6 20.4L71.9 9.0L65.1 2.0L62.1 0.1L16.8 0.2L12.9 8.0L13.2 9.6L58.0 9.6L60.9 12.5L61.4 15.1L57.5 18.5L8.8 18.6Z"/></symbol></svg>
 
 <header>
@@ -1558,23 +1607,57 @@ header{background:var(--bg)}
 <!-- SECTION 07: CONTACT -->
 <section id="contact" class="page" hidden>
   <div class="wrap reveal">
-    <p class="eyebrow">08 &nbsp;/&nbsp; contact</p>
-    <h2>Contact</h2>
-    <p class="intro">Get in touch with us.</p>
-    <ul class="contact">
-      <li>
-        <small>Address</small>
-        <p>Reaperotics<br>Vuda Colony, Kurmanapalem, Visakhapatnam</p>
-      </li>
-      <li>
-        <small>Email</small>
-        <a href="mailto:reaperotics@gmail.com">reaperotics@gmail.com</a>
-      </li>
-      <li>
-        <small>Phone</small>
-        <a href="tel:+918985734542">+91 89857 34542</a>
-      </li>
-    </ul>
+    <div class="ct-top">
+      <div>
+        <p class="eyebrow">08 &nbsp;/&nbsp; contact</p>
+        <h2 class="ct-title">Get in touch</h2>
+        <p class="ct-lead">Have a question, collaboration idea, or just want to learn more?<br>We&rsquo;d love to hear from you.</p>
+        <div class="ct-info">
+          <ul class="ct-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><span>Reaperotics<br>Vuda Colony, Kurmanapalem, Visakhapatnam</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/></svg><a href="mailto:reaperotics@gmail.com">reaperotics@gmail.com</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><a href="tel:+918985734542">+91 89857 34542</a></li>
+          </ul>
+          <p class="ct-tag">Let&rsquo;s build together.</p>
+        </div>
+      </div>
+      <form class="ct-form" id="contactPageForm" novalidate>
+        <div class="ct-row">
+          <div><label for="cpName">Name *</label><input id="cpName" name="name" type="text" placeholder="Your name" autocomplete="name" required></div>
+          <div><label for="cpEmail">Email *</label><input id="cpEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+        </div>
+        <div><label for="cpSubject">Subject *</label>
+          <select id="cpSubject" name="subject" required>
+            <option>General Inquiry</option><option>Service Request</option><option>Internship</option><option>Collaboration</option><option>Other</option>
+          </select></div>
+        <div><label for="cpMsg">Message *</label><textarea id="cpMsg" name="message" placeholder="Your message..." required></textarea></div>
+        <button class="ct-send" type="submit" id="cpSend">Send message <b>&rarr;</b></button>
+        <p class="ct-status" id="cpStatus" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="ct-bottom">
+      <div class="ct-map"><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d913.1083955854726!2d83.16186480485895!3d17.701876900000382!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a396f2da5a89d8d%3A0x9555777d5386da88!2sHIG-30%2C%20Phase%207%2C%20Dwarakapuri%20Colony%2C%20Vuda%20Colony%2C%20Kurmannapalem%2C%20Gajuwaka%2C%20Andhra%20Pradesh%20530049!5e1!3m2!1sen!2sin!4v1797570180891!5m2!1sen!2sin" title="Reaperotics location on Google Maps" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="ct-col">
+        <h4>Quick links</h4>
+        <ul class="ct-links">
+          <li><a href="#about">About <span>&rarr;</span></a></li>
+          <li><a href="#domains">Domains <span>&rarr;</span></a></li>
+          <li><a href="#projects">Projects <span>&rarr;</span></a></li>
+          <li><a href="#internships">Internships <span>&rarr;</span></a></li>
+          <li><a href="#about">People <span>&rarr;</span></a></li>
+        </ul>
+      </div>
+      <div class="ct-col">
+        <h4>Follow us</h4>
+        <div class="ct-social">
+          <a class="soc" href="https://www.linkedin.com/in/hemanth-katumala-2b0b77262/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+          <a class="soc" href="https://github.com/lonelyhemu" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          <a class="soc" href="https://www.instagram.com/lonely_hemu" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+        <span class="ct-rule"></span>
+        <p>Design. Simulate. Train Like Professionals.</p>
+      </div>
+    </div>
   </div>
 </section>
 <!-- LAB -->
@@ -2141,6 +2224,24 @@ var SVC={
   });
 })();
 
+
+/* Contact page form */
+(function(){
+  var form=document.getElementById('contactPageForm');if(!form)return;
+  var st=document.getElementById('cpStatus'),btn=document.getElementById('cpSend');
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();if(!form.reportValidity())return;
+    var data=Object.fromEntries(new FormData(form).entries());
+    data.formType='Contact Message';data.submittedAt=new Date().toISOString();
+    btn.disabled=true;st.textContent='Sending...';st.style.color='';
+    try{
+      await fetch('https://script.google.com/macros/s/AKfycbyFD0uoxyFypV6LvHAxRbX6gbYnPKKlR6HzdPWAsypIsnDwqkquCAAbNd6oHBP4vEbbgA/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});
+      st.textContent='Thank you. Your message has been sent.';st.style.color='#26733b';form.reset();
+    }catch(err){st.textContent='Could not send. Please email reaperotics@gmail.com.';st.style.color='#b00020'}
+    finally{btn.disabled=false}
+  });
+})();
+
 /* Quick contact popup preview interactions */
 (function(){
   var popup=document.getElementById('contactPopup');
@@ -2451,11 +2552,11 @@ function showLabelsStatic(svg){[].forEach.call(svg.querySelectorAll('.lbl'),func
     enterprise:[['Learn','SAP fundamentals'],['Map','ERP workflows laid out end to end'],['Connect','Business systems integrated']]
   };
   var PEOPLE=[
-    {slug:'hemanth',name:'K. Hemanth',role:'Founder and Proprietor',domain:'uav',img:'hemanth.jpeg'},
-    {slug:'reshma',name:'Ommi Reshma',role:'Co-Founder',domain:'robotics',img:'reshma.jpeg'},
-    {slug:'manohar',name:'P. Manohar',role:'Co-Founder',domain:'embedded',img:'manohar.jpeg'},
-    {slug:'karthik',name:'S. Karthik',role:'Co-Founder',domain:'ai',img:'karthik.jpeg'},
-    {slug:'syam',name:'K. Syam',role:'Co-Founder',domain:'cad',img:'syam.jpeg'}
+    {slug:'hemanth',name:'K. Hemanth',role:'Founder and Proprietor',domain:'uav',img:'hemanth.jpeg',li:'https://www.linkedin.com/in/hemanth-katumala-2b0b77262/',gh:'https://github.com/lonelyhemu',ig:'https://www.instagram.com/lonely_hemu'},
+    {slug:'reshma',name:'Ommi Reshma',role:'Co-Founder',domain:'robotics',img:'reshma.jpeg',li:'https://www.linkedin.com/in/ommi-reshma-2246a5300/'},
+    {slug:'manohar',name:'P. Manohar',role:'Co-Founder',domain:'embedded',img:'manohar.jpeg',li:'#',gh:'#'},
+    {slug:'karthik',name:'S. Karthik',role:'Co-Founder',domain:'ai',img:'karthik.jpeg',li:'#',gh:'#'},
+    {slug:'syam',name:'K. Syam',role:'Co-Founder',domain:'cad',img:'syam.jpeg',li:'#',gh:'#'}
   ];
   var BADGE={uav:'UAV',robotics:'Robotics',embedded:'Embedded Systems',ai:'Computer Vision',cad:'CAD'};
   function personFor(key){return PEOPLE.filter(function(p){return p.domain===key})[0]}
@@ -2463,6 +2564,12 @@ function showLabelsStatic(svg){[].forEach.call(svg.querySelectorAll('.lbl'),func
   function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
   function prog(k){return (DOMAIN_DATA[k].internDesc.match(/\(([^)]+)\)/)||[])[1]}
   function pad(n){return (n<10?'0':'')+n}
+  /* Social icons. A link of '#' is a placeholder: the icon shows but does not navigate until a real URL is set in PEOPLE. */
+  var SOCIAL_SVG={li:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>',gh:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>',ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>'},SOCIAL_NAME={li:'LinkedIn',gh:'GitHub',ig:'Instagram'};
+  function socials(p){
+    var out='';['li','gh','ig'].forEach(function(k){if(p[k])out+='<a class="soc" href="'+p[k]+'"'+(p[k]==='#'?' data-pending="1"':' target="_blank" rel="noopener"')+' aria-label="'+p.name+' on '+SOCIAL_NAME[k]+'">'+SOCIAL_SVG[k]+'</a>'});
+    return out?'<div class="soc-row">'+out+'</div>':'';
+  }
 
   /* ---------- Dropdown menus ---------- */
   function makeDD(href,items){
@@ -2577,10 +2684,11 @@ function showLabelsStatic(svg){[].forEach.call(svg.querySelectorAll('.lbl'),func
       '<div class="pp-head"><div class="pp-photo"><img src="'+p.img+'" alt="'+p.name+'"><span class="person-badge">'+BADGE[p.domain]+'</span></div><div>'+
         '<p class="eyebrow">people&nbsp;/&nbsp;'+pad(i+1)+'</p><h2>'+p.name+'</h2><p class="pp-role">'+p.role+'</p>'+
         '<div class="pp-domain"><small>Works in</small><h3>'+d.title+'</h3><p>'+d.overview+'</p></div>'+
-        '<div class="dp-actions"><a class="btn-solid" href="#domain-'+p.domain+'" data-go="'+p.domain+'">Explore '+d.title+' <b>&rarr;</b></a>'+
+        socials(p)+'<div class="dp-actions"><a class="btn-solid" href="#domain-'+p.domain+'" data-go="'+p.domain+'">Explore '+d.title+' <b>&rarr;</b></a>'+
         '<button class="btn-outline" type="button" id="ppContact">Contact the team <b>&rarr;</b></button></div>'+
         '<p class="pp-note">A longer profile for '+p.name+' will appear here.</p></div></div>'+
       '<div class="dp-nav" aria-label="Other team members"><a href="#person-'+pr.slug+'"><span>&larr; Previous</span><strong>'+pr.name+'</strong></a><a href="#person-'+nx.slug+'"><span>Next &rarr;</span><strong>'+nx.name+'</strong></a></div>';
+    [].forEach.call(document.querySelectorAll('#ppBody [data-pending]'),function(a){a.addEventListener('click',function(e){e.preventDefault()})});
     var img=document.querySelector('#ppBody .pp-photo img');
     img.addEventListener('error',function(){fbImg(img)});
     document.getElementById('ppContact').onclick=function(){document.getElementById('openContactPopup').click()};
@@ -2664,8 +2772,9 @@ function showLabelsStatic(svg){[].forEach.call(svg.querySelectorAll('.lbl'),func
   document.querySelectorAll('.person-card').forEach(function(card,i){
     card.style.cursor='pointer';card.setAttribute('tabindex','0');card.setAttribute('role','link');
     var go=function(){location.hash='person-'+PEOPLE[i].slug};
-    card.addEventListener('click',go);
-    card.addEventListener('keydown',function(e){if(e.key==='Enter'){go()}});
+    card.querySelector('.person-info').insertAdjacentHTML('beforeend',socials(PEOPLE[i]));
+    card.addEventListener('click',function(e){if(e.target.closest('.soc')){if(e.target.closest('[data-pending]'))e.preventDefault();return}go()});
+    card.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.target.closest('.soc')){go()}});
   });
   /* Internship panel on the Internships page links to the individual programmes */
   (function(){
