@@ -1,3 +1,7 @@
 # Reaperotics website
 
-Main source: index.html. Route directories contain generated copies; update them after editing the source by running `python scripts/sync_routes.py` from the repository root. Standalone pages: credentials/index.html and internship/index.html. Legacy .html redirects and original asset URLs are retained for external compatibility. Assets are organized under assets/people, assets/icons and assets/brand. CNAME and Google verification remain at the root.
+Edit source files under `src/pages/`, `src/components/`, `src/styles/` and `src/scripts/`. `src/template.html` controls assembly. Do not edit generated root index.html or route copies directly.
+
+Run `python scripts/build_site.py` then `python scripts/sync_routes.py` to rebuild locally. GitHub Actions also rebuilds after pushes to main and the modular development branch.
+
+Standalone credentials and internship pages remain in their own folders. Existing route directories and legacy assets are retained for URL compatibility.
