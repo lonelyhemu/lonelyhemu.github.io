@@ -1,0 +1,93 @@
+
+/* ===== Lightweight layer: no shadows, no hover motion, no page-load animation ===== */
+html{scroll-behavior:auto!important}
+*,*::before,*::after{transition:none!important;animation:none!important;box-shadow:none!important;text-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;will-change:auto!important}
+header{background:var(--bg)}
+.modal-overlay,.registration-overlay,.contact-popover{background:rgba(0,0,0,.6)}
+#projects .project-lock,#projects .project-card:hover .project-lock{filter:none!important}
+.card:hover,#overview .principle-card:hover,#projects .project-card:hover,.ab-domains a:hover,.hero-cta-solid:hover,.btn-solid:hover,.btn-outline:hover,.contact-header-btn:hover,.contact-send:hover,.q-opt:not(:disabled):hover{transform:none!important}
+.more:hover b,.hero-cta-solid:hover b,.btn-solid:hover b,.btn-outline:hover b,.dp-back:hover b,.person-card:hover .person-photo img{transform:none!important}
+/* Domains section keeps its original motion */
+.grid.domains-grid .domain-card{transition:border-color .25s,transform .25s!important}
+.grid.domains-grid .domain-card:hover{transform:translateY(-5px)!important}
+.grid.domains-grid .domain-thumb svg{transition:transform .4s cubic-bezier(.22,1,.36,1)!important}
+.grid.domains-grid .domain-card:hover .domain-thumb svg{transform:scale(1.06)!important}
+.grid.domains-grid .domain-arrow{opacity:0;transform:translateX(-6px);transition:opacity .25s ease,transform .25s ease!important}
+.grid.domains-grid .domain-card:hover .domain-arrow,.grid.domains-grid .domain-card:focus-visible .domain-arrow{opacity:1;transform:none!important}
+#tr{transition:opacity .35s!important}
+.brand:after,#projects .project-card:after{display:none!important}
+#home .interaction-grid{display:none}
+
+/* ===== Domains keep their motion: detail blocks rise in, the drawing assembles ===== */
+@keyframes dpRise{from{transform:translateY(12px)}to{transform:none}}
+#domainPage .dp-block,#domainPage .dp-offer,#domainPage .dp-pipe,#domainPage .dp-svc{animation:dpRise .45s ease both!important;animation-delay:calc(var(--d,0) * 60ms)!important}
+@media(prefers-reduced-motion:reduce){#domainPage *{animation:none!important}}
+
+/* ===== About: polished Vision / Mission headings ===== */
+#about .vision-label,#about .mission-label{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+#about .vision-label::before,#about .mission-label::before{content:"";width:34px;height:2px;background:currentColor;flex:none}
+#about .vision-panel .vision-label,#about .vision-panel .vision-label b,#about .vision-panel .vision-label i{color:var(--bg)}
+#about .vision-panel .vision-label b{font-weight:700}
+#about .vision-panel .vision-label i{font-style:normal;font-weight:500}
+#about .mission-list .mission-label b{color:var(--ink);font-weight:700}
+#about .mission-list .mission-label,#about .mission-list .mission-label i{color:var(--ink)}
+#about .mission-list .mission-label i{font-style:normal;font-weight:500}
+#about .mission-list .mission-label{display:flex}
+#about .vision-label i::before,#about .mission-label i::before{content:"\2013";margin-right:14px;opacity:.6}
+
+#about .vision-panel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#about .vision-panel:after{display:none}
+#about .vision-panel h3{color:var(--bg)}
+#about .vision-panel p{color:var(--bg);opacity:.78}
+#about .vision-panel .vision-index{color:var(--bg);opacity:.6}
+#about .vision-art path,#about .vision-art circle,#about .vision-art rect,#about .vision-art line{stroke:var(--bg)}
+#about .vision-art .accent{stroke:var(--bg);stroke-width:2}
+#about .vision-art .node{fill:var(--ink);stroke:var(--bg)}
+#about .vision-art text{fill:var(--bg);stroke:var(--ink)}
+#about .vision-art .sub{fill:var(--bg);opacity:.7}
+
+/* ===== People: founder feature + co-founder row ===== */
+.grid.people-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.person-card:first-child{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.person-card:first-child .person-photo{width:min(34%,340px);aspect-ratio:auto;min-height:320px;border-bottom:0;border-right:1px solid var(--line);flex:none}
+.person-card:first-child .person-info{justify-content:center;padding:clamp(24px,4vw,48px)}
+.person-card:first-child h3{font-size:clamp(22px,2.6vw,32px);margin-bottom:8px}
+.person-card:first-child .person-role{font-size:14px}
+.person-bio{font-size:15px;line-height:1.7;color:var(--text);max-width:520px;margin-top:16px}
+.person-lead{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-top:12px}
+.person-card:not(:first-child) .person-info{border-top:0}
+@media(max-width:1000px){.grid.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.person-card:first-child{flex-direction:column}.person-card:first-child .person-photo{width:100%;min-height:0;aspect-ratio:4/4;border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.grid.people-grid{grid-template-columns:1fr}}
+
+/* ===== Domain detail page additions ===== */
+.dp-sub{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:34px 0 14px}
+.dp-split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dp-split .dp-block p{margin-bottom:0}
+.dp-rules{list-style:none;display:grid;gap:14px}
+.dp-rules li{font-size:14px;color:var(--muted);line-height:1.6}
+.dp-rules b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+.dp-steps.six{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:30px}
+.dp-steps.six li em{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-bottom:6px}
+.dp-steps.six span{font-size:14px}
+@media(max-width:960px){.dp-split{grid-template-columns:1fr}.dp-steps.six{grid-template-columns:1fr;row-gap:0}}
+
+/* ===== Lab: domain challenges ===== */
+#labTabs,#dcTabs{scroll-margin-top:calc(var(--head) + 16px)}
+.lc{border:1px solid var(--line);background:var(--card);padding:clamp(22px,3vw,34px);margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.lc h3{color:var(--ink);font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;margin:6px 0 8px}
+.lc-k{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.lc-b{font-size:15px;color:var(--muted);line-height:1.65;margin-bottom:18px}
+.lc-list{list-style:none;display:grid;gap:10px}
+.lc-list label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:15px;line-height:1.5;color:var(--ink)}
+.lc-list input{accent-color:var(--accent);margin-top:4px;flex:none}
+.lc-prog{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:18px}
+.lc-bar{height:6px;background:var(--line);margin:8px 0 20px}
+.lc-bar i{display:block;height:100%;width:0;background:var(--accent)}
+.lc .q-text{margin-top:12px}
+@media(max-width:860px){.lc{grid-template-columns:1fr}}
+
+/* ===== FAQ groups ===== */
+#faq .faq-group{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin:38px 0 0;padding-bottom:12px}
+#faq .faq-group:first-child{margin-top:0}
+#faq .faq-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:34px}
