@@ -1,0 +1,30 @@
+
+.ab-who{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);margin-top:44px;align-items:start}
+.ab-big{font-size:clamp(28px,3.6vw,48px);line-height:1.12;letter-spacing:-.04em;color:var(--ink);font-weight:600}
+.ab-text p{font-size:clamp(16px,1.2vw,18px);line-height:1.8;color:var(--text)}
+.ab-stats{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line)}
+.ab-stats li{padding:16px 10px 0 0}.ab-stats li+li{border-left:1px solid var(--line);padding-left:14px}
+.ab-stats b{display:block;font-size:clamp(28px,3vw,40px);color:var(--ink);font-weight:600;letter-spacing:-.04em;line-height:1}
+.ab-stats span{font-size:12px;color:var(--muted)}
+.ab-sec{margin-top:clamp(56px,7vw,96px)}
+.ab-h{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.ab-domains{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ab-domains a,.ab-org div,.ab-prin div{background:var(--card);border:1px solid var(--line);padding:22px;transition:border-color .25s,transform .25s}
+.ab-domains a:hover{border-color:var(--ink);transform:translateY(-4px)}
+.ab-domains b,.ab-org b,.ab-prin b{display:block;color:var(--ink);font-size:16px;margin-bottom:8px;letter-spacing:-.01em}
+.ab-domains span,.ab-org p,.ab-prin p{font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+.ab-org,.ab-prin{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ab-road{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.ab-road li{position:relative;padding:26px 22px 0 0;border-top:1.5px solid var(--line)}
+.ab-road li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.ab-road small{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.ab-road b{display:block;color:var(--ink);font-size:20px;margin-bottom:8px}
+.ab-road p{font-size:14px;color:var(--muted);line-height:1.65}
+#about .internship-panel{margin-top:clamp(56px,7vw,96px)}
+.ticker{overflow:hidden;margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ticker div{display:flex;gap:48px;width:max-content;animation:tick 40s linear infinite}
+.ticker span{font-size:clamp(18px,2vw,26px);font-weight:600;letter-spacing:-.02em;color:var(--faint);white-space:nowrap;display:flex;align-items:center;gap:48px}
+.ticker span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(max-width:1000px){.ab-domains,.ab-org,.ab-prin{grid-template-columns:repeat(2,1fr)}.ab-road{grid-template-columns:repeat(2,1fr);row-gap:34px}}
+@media(max-width:760px){.ab-who{grid-template-columns:1fr}.ab-domains,.ab-org,.ab-prin,.ab-road{grid-template-columns:1fr}.ab-stats{grid-template-columns:repeat(2,1fr)}}
