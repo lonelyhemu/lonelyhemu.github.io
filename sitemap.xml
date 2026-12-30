@@ -1,6 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://reaperotics.me/</loc>
-  </url>
+  <url><loc>https://reaperotics.me/</loc></url>
+  <url><loc>https://reaperotics.me/about/</loc></url>
+  <url><loc>https://reaperotics.me/domains/</loc></url>
+  <url><loc>https://reaperotics.me/projects/</loc></url>
+  <url><loc>https://reaperotics.me/lab/</loc></url>
+  <url><loc>https://reaperotics.me/internships/</loc></url>
+  <url><loc>https://reaperotics.me/faq/</loc></url>
+  <url><loc>https://reaperotics.me/contact/</loc></url>
+  <url><loc>https://reaperotics.me/credentials/</loc></url>
+  <url><loc>https://reaperotics.me/internship/</loc></url>
+  <url><loc>https://reaperotics.me/domain-uav/</loc></url>
+  <url><loc>https://reaperotics.me/domain-robotics/</loc></url>
+  <url><loc>https://reaperotics.me/domain-embedded/</loc></url>
+  <url><loc>https://reaperotics.me/domain-wireless/</loc></url>
+  <url><loc>https://reaperotics.me/domain-vlsi/</loc></url>
+  <url><loc>https://reaperotics.me/domain-cad/</loc></url>
+  <url><loc>https://reaperotics.me/domain-ai/</loc></url>
+  <url><loc>https://reaperotics.me/domain-enterprise/</loc></url>
+  <url><loc>https://reaperotics.me/internship-uav/</loc></url>
+  <url><loc>https://reaperotics.me/internship-robotics/</loc></url>
+  <url><loc>https://reaperotics.me/internship-embedded/</loc></url>
+  <url><loc>https://reaperotics.me/internship-wireless/</loc></url>
+  <url><loc>https://reaperotics.me/internship-vlsi/</loc></url>
+  <url><loc>https://reaperotics.me/internship-cad/</loc></url>
+  <url><loc>https://reaperotics.me/internship-ai/</loc></url>
+  <url><loc>https://reaperotics.me/internship-enterprise/</loc></url>
+  <url><loc>https://reaperotics.me/person-hemanth/</loc></url>
+  <url><loc>https://reaperotics.me/person-reshma/</loc></url>
+  <url><loc>https://reaperotics.me/person-manohar/</loc></url>
+  <url><loc>https://reaperotics.me/person-karthik/</loc></url>
+  <url><loc>https://reaperotics.me/person-syam/</loc></url>
 </urlset>
