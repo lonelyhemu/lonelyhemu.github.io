@@ -1,0 +1,16 @@
+name: Verify website routes
+on:
+  pull_request:
+  push:
+    branches: [main, website/clean-urls-organization]
+permissions:
+  contents: read
+jobs:
+  routes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate routes
+        run: python3 scripts/sync_routes.py
+      - name: Check generated files are current
+        run: git diff --exit-code
