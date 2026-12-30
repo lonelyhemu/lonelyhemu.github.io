@@ -26,87 +26,7 @@ nv.onclick=function(e){if(e.target.tagName==='A')menu(false)};
 
 /* Domain Studio Modal Data & Interactions */
 var DOMAIN_DATA={
-  uav:{
-    num:'01 / domain',
-    title:'UAV and Drones',
-    overview:'Assembly, flight systems, autonomy, and aerial data collection engineered from airframe up.',
-    projects:'Our first projects in UAV and Drones are being built by the team. Check back soon.',
-    internTitle:'Join UAV and Drone Internship',
-    internDesc:'96-day programme (Pilot to Mission Maker) using PX4, ArduPilot, QGroundControl, FreeCAD, and Gazebo SITL.',
-    formValue:'UAV and Drones',
-    href:'/internship-uav/'
-  },
-  robotics:{
-    num:'02 / domain',
-    title:'Robotics',
-    overview:'Mechanisms, closed-loop motion control, rovers, and intelligent automation platforms.',
-    projects:'Our first projects in Robotics are being built by the team. Check back soon.',
-    internTitle:'Join Robotics Internship',
-    internDesc:'96-day ROS 2 programme (Starter to System Maker) with URDF, Gazebo, SLAM, Nav2, MoveIt 2, and OpenCV.',
-    formValue:'Robotics',
-    href:'/internship-robotics/'
-  },
-  embedded:{
-    num:'03 / domain',
-    title:'Embedded Systems',
-    overview:'Microcontrollers, Raspberry Pi, RTOS firmware, and sensor integration.',
-    projects:'Our first projects in Embedded Systems are being built by the team. Check back soon.',
-    internTitle:'Join Embedded Systems Internship',
-    internDesc:'96-day firmware programme (Spark to Product Maker) building Sentinel with Wokwi, PlatformIO, RTOS, and MQTT.',
-    formValue:'Embedded Systems',
-    href:'/internship-embedded/'
-  },
-  wireless:{
-    num:'04 / domain',
-    title:'Wireless Communication',
-    overview:'Software-Defined Radio (SDR), signal processing, RF link design, and connectivity solutions.',
-    projects:'Our first projects in Wireless Communication are being built by the team. Check back soon.',
-    internTitle:'Join Wireless Communication Internship',
-    internDesc:'96-day radio & network programme (Signaller to Systems Engineer) using GNU Radio, Wireshark, ns-3, and Sionna.',
-    formValue:'Wireless Communication',
-    href:'/internship-wireless/'
-  },
-  vlsi:{
-    num:'05 / domain',
-    title:'VLSI and Electronics',
-    overview:'Digital and analog design, RTL verification, synthesis, and practical circuit implementation.',
-    projects:'Our first projects in VLSI and Electronics are being built by the team. Check back soon.',
-    internTitle:'Join VLSI Internship',
-    internDesc:'96-day RTL-to-GDSII programme (Cadet to Chip Maker) using Verilog, cocotb, Yosys, OpenSTA, and OpenLane sky130.',
-    formValue:'VLSI Engineering',
-    href:'/internship-vlsi/'
-  },
-  cad:{
-    num:'06 / domain',
-    title:'CAD and Simulation',
-    overview:'Parametric 3D mechanical design, structural modelling, FEA, and physics simulation.',
-    projects:'Our first projects in CAD and Simulation are being built by the team. Check back soon.',
-    internTitle:'Join CAD and Product Design Internship',
-    internDesc:'96-day product design programme (Sketcher to Showcase) using FreeCAD, CalculiX FEM, KiCad, and Blender.',
-    formValue:'CAD and Simulation',
-    href:'/internship-cad/'
-  },
-  ai:{
-    num:'07 / domain',
-    title:'AI and Software',
-    overview:'Computer vision, web telemetry tools, edge inference, and intelligent data systems.',
-    projects:'Our first projects in AI and Software are being built by the team. Check back soon.',
-    internTitle:'Join Computer Vision & AI Internship',
-    internDesc:'96-day computer vision programme (Seer to Deployer) using OpenCV, PyTorch, YOLO, and Gradio / Hugging Face Spaces.',
-    formValue:'Computer Vision',
-    href:'/internship-ai/'
-  },
-  enterprise:{
-    num:'08 / domain',
-    title:'Enterprise Tools',
-    overview:'SAP and business systems learning, ERP workflows, and scalable engineering operations.',
-    projects:'Our first projects in Enterprise Tools are being built by the team. Check back soon.',
-    internTitle:'Join Enterprise Tools Track',
-    internDesc:'Register for guided learning across SAP, ERP workflows, and business-systems integration alongside our 7 engineering internships.',
-    formValue:'Enterprise Tools',
-    href:'/internships/'
-  }
-};
+@@INCLUDE:src/data/domains/uav.js@@@@INCLUDE:src/data/domains/robotics.js@@@@INCLUDE:src/data/domains/embedded.js@@@@INCLUDE:src/data/domains/wireless.js@@@@INCLUDE:src/data/domains/vlsi.js@@@@INCLUDE:src/data/domains/cad.js@@@@INCLUDE:src/data/domains/ai.js@@@@INCLUDE:src/data/domains/enterprise.js@@};
 
 var domainOverlay=document.getElementById('domainOverlay');
 var dmArt=document.getElementById('dmArt');
@@ -622,13 +542,7 @@ function showLabelsStatic(svg){[].forEach.call(svg.querySelectorAll('.lbl'),func
     ai:[['See','Images handled with OpenCV'],['Train','Models trained in PyTorch'],['Detect','Objects found with YOLO'],['Deploy','Demos shipped on Gradio and Hugging Face Spaces']],
     enterprise:[['Learn','SAP fundamentals'],['Map','ERP workflows laid out end to end'],['Connect','Business systems integrated']]
   };
-  var PEOPLE=[
-    {slug:'hemanth',name:'K. Hemanth',role:'Founder and Proprietor',domain:'uav',img:'/assets/people/hemanth.jpeg',li:'https://www.linkedin.com/in/hemanth-katumala-2b0b77262/',ig:'https://www.instagram.com/lonely_hemu'},
-    {slug:'reshma',name:'Ommi Reshma',role:'Co-Founder',domain:'robotics',img:'/assets/people/reshma.jpeg',li:'https://www.linkedin.com/in/ommi-reshma-2246a5300/'},
-    {slug:'manohar',name:'P. Manohar',role:'Co-Founder',domain:'embedded',img:'/assets/people/manohar.jpeg',li:'https://www.linkedin.com/in/manohara-reddy-penumallu-8915aa457/'},
-    {slug:'karthik',name:'S. Karthik',role:'Co-Founder',domain:'ai',img:'/assets/people/karthik.jpeg',li:'https://www.linkedin.com/in/s-karthik-23181a363/'},
-    {slug:'syam',name:'K. Syam',role:'Co-Founder',domain:'cad',img:'/assets/people/syam.jpeg',li:'#'}
-  ];
+@@INCLUDE:src/data/people/team.js@@
   var BADGE={uav:'UAV',robotics:'Robotics',embedded:'Embedded Systems',ai:'Computer Vision',cad:'CAD'};
   function personFor(key){return PEOPLE.filter(function(p){return p.domain===key})[0]}
   function internName(k){return DOMAIN_DATA[k].internTitle.replace(/^Join\s+/,'')}
