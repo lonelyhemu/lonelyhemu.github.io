@@ -1,9 +1,29 @@
-# Reaperotics website
+# Reaperotics
 
-Edit source files under `src/pages/`, `src/components/`, `src/styles/` and `src/scripts/`. `src/template.html` controls assembly. Do not edit generated root index.html or route copies directly.
+[Open the website](https://reaperotics.me/)
 
-Run `python scripts/build_site.py` then `python scripts/sync_routes.py` to rebuild locally. GitHub Actions also rebuilds after pushes to main and the modular development branch.
+Each of the eight navigation sections has its own folder. Edit its `index.html` to change the main text and its CSS file to change the design. Keep the settings between the two `---` lines at the top of the file.
 
-Standalone credentials and internship pages remain in their own folders. Existing route directories and legacy assets are retained for URL compatibility.
+| Section | Page content | Related files |
+| --- | --- | --- |
+| [Home](https://reaperotics.me/) | [home/index.html](home/index.html) | [Quiz](home/quiz.js) and [overview link](home/overview.html) |
+| [About](https://reaperotics.me/about/) | [about/index.html](about/index.html) | [Credentials](about/credentials.html) and [team profiles](about/) |
+| [Domains](https://reaperotics.me/domains/) | [domains/index.html](domains/index.html) | One file per domain with its description, services, tools and process, such as [UAV](domains/uav.html) |
+| [Projects](https://reaperotics.me/projects/) | [projects/index.html](projects/index.html) | [Showcase styles](projects/projects.css) |
+| [Lab](https://reaperotics.me/lab/) | [lab/index.html](lab/index.html) | [Calculators and glossary](lab/calculators.js) and [challenges](lab/challenges.js) |
+| [Internships](https://reaperotics.me/internships/) | [internships/index.html](internships/index.html) | One file per programme, such as [Embedded](internships/embedded.html). The [older page](internships/legacy.html) uses the same seven curricula. |
+| [FAQ](https://reaperotics.me/faq/) | [faq/index.html](faq/index.html) | [Question styles](faq/faq.css) |
+| [Contact](https://reaperotics.me/contact/) | [contact/index.html](contact/index.html) | [Contact form](contact/form.js) and [header popup](contact/popup.js) |
 
-Domain descriptions: `src/data/domains/`. Detailed internship curricula: `src/data/internships/`. Team profiles: `src/data/people/team.js`. These files are JavaScript object fragments assembled by the build; retain surrounding punctuation.
+## Shared files
+
+- [Header](_includes/header.html), [footer](_includes/footer.html), [logo](_includes/logo.html) and [forms](_includes/) come from reusable HTML files.
+- [The page layout](_layouts/site.html) loads the shared header and footer, then the scripts each section needs.
+- [Assets](assets/) contains photos, icons, shared styles and the [form endpoint](assets/forms.js). The two JPEGs in the root keep image links in previously sent emails working.
+- `CNAME`, `sitemap.xml` and the Google verification file support the domain and search visibility.
+
+## Publishing
+
+Commit changes to `main`. GitHub Pages builds the site with Jekyll. The `permalink` in [home/index.html](home/index.html) publishes the homepage at `/`. The same setting lets [domains/uav.html](domains/uav.html) publish at `/domain-uav/`. The generated pages stay out of Git.
+
+For a local preview with Jekyll installed, run `jekyll serve` from the repository root and open [localhost](http://localhost:4000/).

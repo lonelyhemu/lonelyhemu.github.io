@@ -1,0 +1,63 @@
+---
+layout: site
+section: domains
+permalink: /domain-robotics/
+title: Robotics
+kind: domain
+key: robotics
+position: 2
+domain:
+  num: 02 / domain
+  title: Robotics
+  overview: Mechanisms, closed-loop motion control, rovers, and intelligent automation platforms.
+  projects: Our first projects in Robotics are being built by the team. Check back soon.
+  internTitle: Join Robotics Internship
+  internDesc: 96-day ROS 2 programme (Starter to System Maker) with URDF, Gazebo, SLAM, Nav2, MoveIt 2, and OpenCV.
+  formValue: Robotics
+service:
+  solutions: Robots, arms and automation prototypes, from the mechanism to the software that drives it.
+  value: Behaviour is proven in simulation first, so the hardware build is shorter and cheaper to correct.
+  services:
+  - - Mobile robot and rover design
+    - Chassis, drive system, sensors and controller chosen for your terrain and payload.
+  - - Robot arm and mechanism design
+    - Links, joints and grippers modelled and sized for the reach and load you need.
+  - - ROS 2 software and control
+    - Nodes, drivers and motion control written and organised in ROS 2.
+  - - Navigation and mapping
+    - SLAM and Nav2 set up so a robot can map a space and move through it.
+  - - Simulation of your robot
+    - A URDF model and Gazebo world built so behaviour is tested before hardware.
+  deliver:
+  - URDF model and simulation world
+  - ROS 2 packages with a README
+  - Mechanical drawings and parts list
+  - Test results and a demo recording
+  steps:
+  - We learn the task, the environment and what the robot must do each day.
+  - Targets for speed, payload, reach and accuracy are agreed, with milestones.
+  - The mechanism and URDF model are drawn, with motor and gear sizing checked.
+  - ROS 2 packages, control code and sensor drivers are written and connected.
+  - The robot is run in Gazebo, then tested for repeatability and edge cases.
+  - Code, models, drawings and a demo are handed over with a short walkthrough.
+toolkit:
+- ROS 2
+- URDF
+- Gazebo
+- SLAM
+- Nav2
+- MoveIt 2
+- OpenCV
+flow:
+- - Model
+  - Links and joints described in URDF
+- - Simulate
+  - Physics and sensors tested in Gazebo
+- - Map
+  - SLAM builds a map from lidar and odometry
+- - Navigate
+  - Nav2 plans paths and drives the base
+- - Manipulate
+  - MoveIt 2 plans the arm motion
+---
+{% include_relative _detail.html %}

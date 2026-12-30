@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% if page.section != 'home' %}{{ page.title | escape }} | {% endif %}Reaperotics</title>
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="description" content="Independent engineering, robotics, electronics and technology research and development. Based in Visakhapatnam, India.">
+  <meta property="og:title" content="REAPEROTICS | Engineering &amp; Technology">
+  <meta property="og:description" content="Independent engineering, robotics, electronics and technology research and development. Based in Visakhapatnam, India.">
+  <link rel="icon" href="/assets/icons/favicon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/icons/favicon.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon-black.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon-white.svg" media="(prefers-color-scheme: dark)">
+  {% include theme.html %}
+  {% include organisation.html %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Orbitron:wght@800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/base.css">
+  <link rel="stylesheet" href="/{{ page.section }}/{{ page.section }}.css">
+  <link rel="stylesheet" href="/assets/layout.css">
+</head>
+<body data-section="{{ page.section }}" data-key="{{ page.key }}" data-jump="{{ page.jump }}">
+  {% include logo.html %}
+  {% include header.html %}
+  <main>
+    {% if page.reuse %}
+      {% assign parent_page = site.pages | where: 'permalink', page.reuse | first %}
+      {{ parent_page.content }}
+    {% else %}
+      {{ content }}
+    {% endif %}
+  </main>
+  {% include footer.html %}
+  {% include contact-popup.html %}
+  {% assign routes = site.pages | where: 'layout', 'site' | map: 'permalink' %}
+  <script type="application/json" id="site-paths">{{ routes | jsonify }}</script>
+  <script src="/assets/site.js"></script>
+  <script src="/contact/popup.js"></script>
+  {% if page.section == 'contact' or page.section == 'faq' or page.section == 'internships' or page.kind == 'domain' %}
+    <script src="/assets/forms.js"></script>
+  {% endif %}
+
+  {% if page.section == 'about' or page.section == 'domains' or page.section == 'internships' or page.section == 'faq' %}
+    <script src="/assets/catalogue.js"></script>
+  {% endif %}
+  {% if page.kind == 'domain' or page.kind == 'enterprise' %}
+    <script src="/domains/learning.js"></script>
+  {% endif %}
+  {% if page.kind == 'domain' or page.section == 'faq' %}
+    {% include service.html %}
+    <script src="/domains/services.js"></script>
+    <script src="/domains/request.js"></script>
+  {% endif %}
+  {% if page.section == 'domains' or page.section == 'internships' or page.kind == 'person' %}
+    <script src="/domains/scenes.js"></script>
+  {% endif %}
+  {% if page.section == 'domains' or page.kind == 'person' or page.kind == 'enterprise' %}
+    {% include transition.html %}
+    <script src="/domains/transition.js"></script>
+  {% endif %}
+
+  {% case page.section %}
+    {% when 'home' %}
+      <script src="/home/quiz.js"></script>
+    {% when 'about' %}
+      <script src="/about/team.js"></script>
+    {% when 'domains' %}
+      {% if page.kind == 'domain' %}
+        <script src="/domains/details.js"></script>
+      {% endif %}
+    {% when 'lab' %}
+      <script src="/lab/calculators.js"></script>
+      <script src="/lab/challenges.js"></script>
+    {% when 'internships' %}
+      {% include registration.html %}
+      <script src="/internships/registration.js"></script>
+      {% if page.kind == 'enterprise' %}
+        <script src="/internships/enterprise.js"></script>
+      {% else %}
+        <script src="/internships/data.js"></script>
+        <script src="/internships/programmes.js"></script>
+      {% endif %}
+    {% when 'contact' %}
+      <script src="/contact/form.js"></script>
+  {% endcase %}
+</body>
+</html>

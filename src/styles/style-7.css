@@ -1,7 +1,0 @@
-
-/* Entrance slide / unfold effects switched off: content simply appears in place */
-.reveal .eyebrow,.reveal h2,.reveal .intro,.reveal .internship-panel,.reveal .grid>.card,.reveal .contact>li,
-#home .copy .eyebrow,#home .copy h1,#home .copy .tag,#home .copy .lead,#home .copy .hero-actions,
-.hero-emblem-draw,.modal-box,.domain-modal,.dp-block,.dp-pipe,.page-enter{opacity:1!important;animation:none!important;clip-path:none!important}
-.reveal .eyebrow,.hero-emblem-draw,.domain-modal,.page-enter{transform:none!important;transition:none!important}
-.reveal .eyebrow::before,#home .copy .eyebrow::before{transform:none!important;animation:none!important;transition:none!important}

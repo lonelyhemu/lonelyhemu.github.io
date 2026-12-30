@@ -1,0 +1,8 @@
+title: Reaperotics
+url: https://reaperotics.me
+baseurl: ""
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

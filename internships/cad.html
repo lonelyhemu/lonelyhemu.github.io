@@ -1,0 +1,87 @@
+---
+layout: site
+section: internships
+permalink: /internship-cad/
+title: CAD and Product Design Internship
+kind: programme
+key: cad
+position: 7
+code: cad
+reuse: /internships/
+programme:
+  tab: CAD and Product
+  name: CAD and Product Design Internship
+  desc: Go from sketch to a manufacturable product. You learn parametric CAD, assemblies, drawings, mechanisms and strength
+    analysis, then design a complete desktop robot arm with electronics and a manufacturing package.
+  levels:
+  - - Sketcher
+    - Weeks 1–4
+    - 'Sketches, solids, parametric design, assemblies and drawings. Milestone 1: a complete product with drawings and
+      a parts list.'
+  - - Mechanic
+    - Weeks 5–8
+    - 'Linkages, gears, motors, bearings and strength analysis. Milestone 2: a powered mechanism with analysis.'
+  - - Product Designer
+    - Weeks 9–13
+    - 'The desktop robot arm: structure, gripper, KiCad electronics and a manufacturing package. Milestone 3.'
+  - - Showcase
+    - Weeks 14–16
+    - Drone frames and rovers, your capstone product, Blender renders and a portfolio page.
+  out:
+  - Model parametric parts and assemblies that never break when edited
+  - Produce engineering drawings with dimensions and tolerances
+  - Check a design for strength with FEM and improve it
+  - Design a circuit board in KiCad and fit it into your model
+  - Prepare parts for 3D printing and laser cutting with a bill of materials
+  - Completion certificate, resume entries and a rendered portfolio
+  apps:
+  - - Product design
+    - Consumer devices and enclosures.
+  - - Mechanical engineering
+    - Mechanisms, gears and drive systems.
+  - - Robotics and drones
+    - Frames, arms and chassis.
+  - - Manufacturing and startups
+    - From idea to a buildable package.
+  tools:
+  - - FreeCAD
+    - Parametric 3D design, drawings and FEM
+    - https://www.freecad.org
+    - 'Ubuntu or WSL:
+
+      sudo apt install freecad
+
+      Windows or Mac: use the installer.'
+    - TechDraw makes drawings and FEM runs strength analysis.
+  - - Onshape (free plan)
+    - Browser CAD
+    - https://www.onshape.com
+    - Nothing to install. Create a free account.
+    - Good on a low-end laptop. Free plan models are public.
+  - - CalculiX
+    - Strength solver for FreeCAD FEM
+    - https://www.calculix.de
+    - 'Ubuntu or WSL:
+
+      sudo apt install calculix-ccx'
+    - FreeCAD calls it for your analysis.
+  - - KiCad
+    - Schematic and circuit board
+    - https://www.kicad.org
+    - 'Ubuntu or WSL:
+
+      sudo apt install kicad'
+    - Used in Week 11 for the arm's controller board.
+  - - Blender
+    - Rendering and animation
+    - https://www.blender.org
+    - 'Download from the website, or on Ubuntu:
+
+      sudo snap install blender --classic'
+    - Used in Week 16 for renders and exploded animations.
+  - - PrusaSlicer / Cura
+    - Print preparation
+    - https://github.com/prusa3d/PrusaSlicer
+    - Download the installer from the releases page.
+    - Slice your parts and check orientation before printing.
+---

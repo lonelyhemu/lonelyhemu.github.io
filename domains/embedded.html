@@ -1,0 +1,59 @@
+---
+layout: site
+section: domains
+permalink: /domain-embedded/
+title: Embedded Systems
+kind: domain
+key: embedded
+position: 3
+domain:
+  num: 03 / domain
+  title: Embedded Systems
+  overview: Microcontrollers, Raspberry Pi, RTOS firmware, and sensor integration.
+  projects: Our first projects in Embedded Systems are being built by the team. Check back soon.
+  internTitle: Join Embedded Systems Internship
+  internDesc: 96-day firmware programme (Spark to Product Maker) building Sentinel with Wokwi, PlatformIO, RTOS, and
+    MQTT.
+  formValue: Embedded Systems
+service:
+  solutions: 'Working device prototypes: the firmware, the circuit and the connection to the cloud.'
+  value: You get a documented prototype that another engineer can pick up, not a one-off that only works on our bench.
+  services:
+  - - Custom firmware development
+    - Clean, documented firmware for microcontrollers and Raspberry Pi projects.
+  - - Sensor and actuator integration
+    - Sensors, motors and displays wired up and read reliably over I2C, SPI and UART.
+  - - RTOS-based design
+    - Tasks, timing and priorities structured so the device responds on time.
+  - - IoT connectivity
+    - Devices that report data over Wi-Fi using MQTT to a dashboard.
+  - - Prototyping and circuit design
+    - Circuits tried in Wokwi and on a breadboard, then drawn up as a schematic.
+  deliver:
+  - Firmware source with build instructions
+  - Schematic and wiring diagram
+  - Pin map and test log
+  - Short user and maintenance guide
+  steps:
+  - We find out what the device must sense, control and report, and its power limits.
+  - Inputs, outputs, pins, power budget and a feature list are agreed.
+  - Circuit and firmware architecture are drawn, and the circuit is tried in Wokwi.
+  - Firmware is written in PlatformIO and tested on the hardware step by step.
+  - Timing, power use and failure cases such as a lost signal are checked.
+  - Source code, schematic and guide are handed over with a demonstration.
+toolkit:
+- Wokwi
+- PlatformIO
+- RTOS
+- MQTT
+flow:
+- - Prototype
+  - Circuits tried out in Wokwi
+- - Write firmware
+  - Projects built with PlatformIO
+- - Schedule
+  - Tasks managed by an RTOS
+- - Connect
+  - Devices report over MQTT
+---
+{% include_relative _detail.html %}

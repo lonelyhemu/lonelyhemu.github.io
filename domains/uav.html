@@ -1,0 +1,61 @@
+---
+layout: site
+section: domains
+permalink: /domain-uav/
+title: UAV and Drones
+kind: domain
+key: uav
+position: 1
+domain:
+  num: 01 / domain
+  title: UAV and Drones
+  overview: Assembly, flight systems, autonomy, and aerial data collection engineered from airframe up.
+  projects: Our first projects in UAV and Drones are being built by the team. Check back soon.
+  internTitle: Join UAV and Drone Internship
+  internDesc: 96-day programme (Pilot to Mission Maker) using PX4, ArduPilot, QGroundControl, FreeCAD, and Gazebo SITL.
+  formValue: UAV and Drones
+service:
+  solutions: Custom-built drones, tuned flight controllers and planned autonomous missions for mapping, inspection and
+    monitoring.
+  value: Your mission is flown in simulation before the aircraft leaves the ground, which cuts risk, rework and wasted
+    flight time.
+  services:
+  - - Custom drone design and build
+    - Airframe, motors, ESCs, battery and payload chosen around your weight, range and flight-time needs.
+  - - Flight controller setup and tuning
+    - PX4 or ArduPilot configured, calibrated and tuned for stable, predictable flight.
+  - - Autonomous mission planning
+    - Waypoint, survey and inspection missions planned and tested in QGroundControl.
+  - - Simulation and failure testing
+    - Missions and failsafes rehearsed in Gazebo SITL before any real flight.
+  - - Aerial data collection planning
+    - Altitude, overlap and camera settings worked out for mapping and inspection jobs.
+  deliver:
+  - Bill of materials with sourcing notes
+  - Wiring diagram and configured parameter files
+  - Simulation logs and a test report
+  - Build, flight and safety documentation
+  steps:
+  - We discuss what the aircraft must carry, how far and how long it must fly, and where it will operate.
+  - Requirements are written up with weight, range and payload targets, and a plan with milestones.
+  - Airframe and component choices are modelled in FreeCAD and checked with flight-time estimates.
+  - The flight stack is set up, sensors are calibrated and the mission plan is prepared.
+  - Missions run in Gazebo SITL, with failsafe and low-battery cases tried on purpose.
+  - Files, documentation and a walkthrough are handed over, with help while you start flying.
+toolkit:
+- PX4
+- ArduPilot
+- QGroundControl
+- FreeCAD
+- Gazebo SITL
+flow:
+- - Build
+  - Airframe modelled in FreeCAD
+- - Configure
+  - Flight stack set up in PX4 and ArduPilot
+- - Simulate
+  - Missions rehearsed in Gazebo SITL
+- - Fly
+  - Mission planned and flown from QGroundControl
+---
+{% include_relative _detail.html %}

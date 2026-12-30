@@ -1,0 +1,109 @@
+/* Domain Cards with Visuals & Interactive Studio Feel */
+.grid.domains-grid {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.domain-card {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  min-height: auto;
+  cursor: pointer;
+  position: relative;
+}
+.domain-card:hover {
+  border-color: var(--ink);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14);
+}
+.domain-thumb {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.domain-thumb svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.domain-card:hover .domain-thumb svg {
+  transform: scale(1.06);
+}
+.domain-body {
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.domain-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.domain-meta span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+.domain-meta .domain-badge {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.domain-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: uppercase;
+}
+.domain-card p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.domain-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+}
+.domain-arrow {
+  font-size: 16px;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+.domain-card:hover .domain-arrow,
+.domain-card:focus-visible .domain-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@media (max-width: 1150px) {
+  .grid.domains-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .grid.domains-grid {
+    grid-template-columns: 1fr;
+  }
+}

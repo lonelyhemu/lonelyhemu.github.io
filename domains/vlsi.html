@@ -1,0 +1,62 @@
+---
+layout: site
+section: domains
+permalink: /domain-vlsi/
+title: VLSI and Electronics
+kind: domain
+key: vlsi
+position: 5
+domain:
+  num: 05 / domain
+  title: VLSI and Electronics
+  overview: Digital and analog design, RTL verification, synthesis, and practical circuit implementation.
+  projects: Our first projects in VLSI and Electronics are being built by the team. Check back soon.
+  internTitle: Join VLSI Internship
+  internDesc: 96-day RTL-to-GDSII programme (Cadet to Chip Maker) using Verilog, cocotb, Yosys, OpenSTA, and OpenLane
+    sky130.
+  formValue: VLSI Engineering
+service:
+  solutions: Digital designs, verification and early-stage chip flow runs, built with open-source tools.
+  value: Open-source tools mean no licence cost, and every design arrives with its tests so you can re-run them yourself.
+  services:
+  - - Digital design in Verilog
+    - Modules and small systems written as clean, synthesisable RTL.
+  - - Verification and testbenches
+    - Designs tested with cocotb so bugs are found before synthesis.
+  - - Synthesis and timing analysis
+    - Designs mapped with Yosys and checked with OpenSTA.
+  - - RTL-to-layout flow
+    - Small designs taken through OpenLane on sky130 toward a GDSII layout.
+  - - Practical electronics design
+    - Analog and digital circuits designed, simulated and prepared for building.
+  deliver:
+  - RTL source and testbenches
+  - Synthesis and timing reports
+  - Layout run results
+  - Circuit schematics with notes
+  steps:
+  - We learn the function the design must perform and its speed and size limits.
+  - Interfaces, clock targets and test cases are written down.
+  - The design is written in Verilog with a clear block structure.
+  - Testbenches are written in cocotb and the design is fixed until they pass.
+  - Yosys and OpenSTA reports are checked, and the flow is run through OpenLane.
+  - Source, tests and reports are handed over with a walkthrough of the results.
+toolkit:
+- Verilog
+- cocotb
+- Yosys
+- OpenSTA
+- OpenLane sky130
+flow:
+- - Describe
+  - Hardware written in Verilog
+- - Verify
+  - Tested with cocotb
+- - Synthesise
+  - Mapped to gates with Yosys
+- - Check timing
+  - Signed off with OpenSTA
+- - Lay out
+  - Taken to GDSII with OpenLane sky130
+---
+{% include_relative _detail.html %}

@@ -1,0 +1,61 @@
+---
+layout: site
+section: home
+permalink: /
+title: Home
+---
+<section id="home">
+  <div class="art" aria-hidden="true">
+    <!-- coordinates match the original 1600x640 design + orbital telemetry ring -->
+    <svg class="lines" viewBox="930 0 670 640">
+      <path d="M1221 -200V170M1221 384V900M933 267H1050M1441 306H1900M1209 502H1233"/>
+      <path d="M1323 112C1390 150 1438 220 1441 306M1036 305C1038 385 1076 448 1133 479"/>
+      <circle cx="1277" cy="344" r="245" stroke-dasharray="3 9" opacity="0.55" class="orbit-ring"/>
+    </svg>
+    <svg class="hero-emblem-draw" viewBox="930 0 670 640"><use href="#mark" x="1090" y="117" width="375" height="455"/></svg>
+  </div>
+  <div class="copy">
+    <p class="eyebrow">Engineer &nbsp;/&nbsp; Innovate &nbsp;/&nbsp; Research</p>
+    <h1 aria-label="Reaperotics"><svg viewBox="0 0 706.5 46.5" aria-hidden="true"><use href="#word"/></svg></h1>
+    <p class="tag">Design. Simulate. Train like professionals.</p>
+    <p class="lead">A multidisciplinary engineering collective, building intelligent systems for a smarter tomorrow.</p>
+    <div class="hero-actions">
+      <a class="more" href="/domains/">Explore domains <b>&rarr;</b></a>
+      <a class="hero-cta-solid" href="/internships/">Internships <b>&rarr;</b></a>
+    </div>
+  </div>
+  <div class="dots">
+    <a href="/" aria-label="Home">01</a>
+    <a href="/about/" aria-label="About">02</a>
+    <a href="/domains/" aria-label="Domains">03</a>
+    <a href="/projects/" aria-label="Projects">04</a>
+    <a href="/internships/" aria-label="Internships">05</a>
+    <a href="/faq/" aria-label="FAQ">07</a>
+    <a href="/contact/" aria-label="Contact">08</a>
+  </div>
+  <a class="scroll" href="/overview/"><i></i>Scroll down</a>
+  <div class="floor" aria-hidden="true"><svg viewBox="0 0 28 24"><path d="M0 22.5L28 3.5" fill="none" stroke="currentColor"/></svg></div>
+</section>
+
+<section id="overview" class="page">
+  <div class="wrap reveal">
+    <p class="eyebrow">01 &nbsp;/&nbsp; home</p>
+    <div class="overview-shell">
+      <div class="overview-main">
+        <span class="home-kicker">Curiosity into creation</span>
+        <h2>We turn ideas into things that move the world forward.</h2>
+      </div>
+      <div class="overview-copy">
+        <p class="intro">Rooted in Visakhapatnam, India, Reaperotics began with a simple realisation: instead of waiting for opportunities, we could create them.</p>
+        <p class="intro next">We are a team of engineering students from different streams, brought together by curiosity and the belief that real skills are built through experience. We explore ideas, solve problems together and turn what we learn into something useful — growing from a local initiative into a place where ideas can become meaningful work.</p>
+        <div class="home-quote">“Learn with intent. Build with purpose. Grow together.”</div>
+      </div>
+    </div>
+    <div class="overview-principles" aria-label="Our principles">
+      <article class="principle-card"><span>01</span><h3>Question</h3><p>Stay curious. Look beyond the obvious.</p></article>
+      <article class="principle-card"><span>02</span><h3>Experiment</h3><p>Learn by testing, making and improving.</p></article>
+      <article class="principle-card"><span>03</span><h3>Create</h3><p>Turn shared effort into meaningful work.</p></article>
+    </div>
+    <div class="quiz" id="quiz"><div class="q-top"><small>Quick challenge <span id="qN"></span></small><span id="qScore" class="q-score"></span></div><p class="q-text" id="qText"></p><div class="q-opts" id="qOpts"></div><div class="q-fb" id="qFb" aria-live="polite" hidden><p id="qWhy"></p><button type="button" class="btn-outline" id="qNext">Next question <b>&rarr;</b></button></div></div>
+  </div>
+</section>
